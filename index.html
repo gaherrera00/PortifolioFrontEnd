@@ -197,6 +197,51 @@ body::before{background:#101214}
 .ctc{padding:clamp(28px,5vw,54px)!important}.ctc .s2{margin-top:12px}
 #home .demo{color:#68736d;border-top:1px solid #252b28;margin-top:90px;padding-top:30px}
 .lk{color:#b5e3c4;text-decoration:none}.lk:hover{text-decoration:underline}
+
+/* Projetos reais do GitHub */
+.app-projects{padding-top:38px}
+.app-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.app-shot{height:190px;padding:18px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;border-bottom:1px solid #303835}
+.app-shot.sales{background:radial-gradient(circle at 80% 10%,rgba(72,160,130,.28),transparent 36%),linear-gradient(135deg,#142a27,#101917)}
+.app-shot.environment{background:radial-gradient(circle at 80% 10%,rgba(80,170,220,.25),transparent 36%),linear-gradient(135deg,#102638,#101a25)}
+
+.app-shot.doceria{background:radial-gradient(circle at 78% 22%,rgba(255,226,193,.5),transparent 30%),linear-gradient(135deg,#f5dfd0,#f7eee5);border-bottom-color:#ead5c5;color:#4a2e2a}
+.app-shot.doceria .shot-top{color:#6d4038;font-weight:800}
+.doceria-preview{display:flex;align-items:center;justify-content:space-between;gap:12px;flex:1;padding:8px 4px}
+.doceria-copy{display:flex;flex-direction:column;gap:5px;color:#583a32}
+.doceria-copy small{font-size:8px;letter-spacing:.16em;font-weight:800;color:#9b6b5d}
+.doceria-copy b{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.02;letter-spacing:-.04em}
+.doceria-copy span{font-size:9px;color:#8a6258}
+.doceria-sweets{display:flex;flex-direction:column;gap:2px;transform:rotate(-7deg)}
+.doceria-sweets i{font-style:normal;font-size:29px;filter:drop-shadow(0 5px 5px rgba(80,45,35,.15))}
+.doceria-nav{display:flex;gap:12px;color:#815b50;font-size:8px;font-weight:800;letter-spacing:.08em}
+.app-shot.barber{background:radial-gradient(circle at 78% 20%,rgba(180,143,73,.2),transparent 34%),linear-gradient(135deg,#171614,#090909);border-bottom-color:#3e3424}
+.app-shot.barber .shot-top{color:#d9c08a;font-weight:800}
+.barber-preview{display:grid;grid-template-columns:1fr 1.1fr;gap:12px;align-items:center;flex:1;padding:8px 2px}
+.barber-preview>div:first-child{display:flex;flex-direction:column;gap:5px}
+.barber-preview small{font-size:8px;letter-spacing:.12em;color:#bca16c}
+.barber-preview>div:first-child b{font-size:23px;line-height:1.02;letter-spacing:-.04em;color:#f5f0e5}
+.barber-preview>div:first-child span{font-size:8px;letter-spacing:.1em;color:#9b927e}
+.barber-panel{display:flex;flex-direction:column;gap:5px;padding:9px;background:rgba(255,255,255,.055);border:1px solid rgba(207,177,115,.22);border-radius:8px}
+.barber-panel i{display:flex;justify-content:space-between;padding-top:4px;border-top:1px solid rgba(255,255,255,.1);font-size:9px;font-style:normal;color:#d5c9ae}
+.barber-panel i b{font-size:9px;color:#fff}
+.barber-footer{display:flex;gap:15px;color:#c7b17e;font-size:8px;font-weight:800;letter-spacing:.12em}
+
+.app-shot .shot-top{display:flex;justify-content:space-between;align-items:center;color:#c9d6cf;font-size:10px;letter-spacing:.13em;text-transform:uppercase}
+.app-shot .shot-title{color:#f1f5f2;font-size:22px;font-weight:700;letter-spacing:-.04em}
+.app-shot .shot-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.app-shot .shot-kpis span{padding:9px 7px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);border-radius:8px;color:#dce9e2;font-size:10px}
+.app-shot .shot-kpis b{display:block;font-size:15px;color:#fff;margin-top:3px}
+.app-shot .shot-bars{height:54px;display:flex;align-items:end;gap:6px;padding:0 10px}
+.app-shot .shot-bars i{display:block;flex:1;border-radius:4px 4px 0 0;background:linear-gradient(180deg,#75d5aa,#247c61);min-height:12px}
+.app-shot.environment .shot-bars i{background:linear-gradient(180deg,#8bd5ee,#367ca3)}
+.app-projects .pb{min-height:255px}
+.app-actions{display:flex;gap:9px;margin-top:auto}
+.app-actions .btn{width:auto!important;flex:1;justify-content:center!important;text-align:center;padding:0 12px}
+.app-actions .btn.code{background:transparent!important;color:#d8e1db!important;border:1px solid #46534b}
+.app-projects .pb p{min-height:78px}
+@media(max-width:520px){.app-shot{height:175px}.app-projects .pb{min-height:0}.app-actions{flex-direction:column}.app-actions .btn{width:100%!important}}
+
 /* Barra e navegação dos conceitos */
 #topD{background:#111;color:#fff}.tab{border-radius:999px;font-size:12px;min-height:36px}.tab.on{background:#d8f3df;color:#14251a}
 .demo-ribbon{display:flex;justify-content:space-between;gap:12px;padding:14px 0 0;color:var(--mut);font-size:9px;letter-spacing:.14em;font-weight:800}.demo-ribbon span:first-child{color:var(--c)}
@@ -229,15 +274,88 @@ body::before{background:#101214}
 </head>
 <body>
 <a class="sk" href="#app">Pular para o conteúdo</a>
-<div class="top" id="topH"><b class="br">Gabriel Herrera</b><div class="tabs"><a class="nl" href="#" data-t="projetos">Projetos</a><a class="nl" href="#" data-t="processo">Processo</a><a class="nl" href="#" data-t="formacao">Formação</a><a class="nl" href="#" data-t="competencias">Competências</a><a class="nl" href="#" data-t="contato">Contato</a></div><a class="btn sm own" style="background:#34d399;color:#111" href="https://wa.me/5511954464454?text=Ol%C3%A1%20Gabriel!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20uma%20landing%20page." target="_blank" rel="noopener">Falar comigo</a></div>
+<div class="top" id="topH"><b class="br">Gabriel Herrera</b><div class="tabs"><a class="nl" href="#" data-t="projetos">Landing pages</a><a class="nl" href="#" data-t="aplicacoes">Aplicações</a><a class="nl" href="#" data-t="processo">Processo</a><a class="nl" href="#" data-t="formacao">Formação</a><a class="nl" href="#" data-t="competencias">Competências</a><a class="nl" href="#" data-t="contato">Contato</a></div><a class="btn sm own" style="background:#34d399;color:#111" href="https://wa.me/5511954464454?text=Ol%C3%A1%20Gabriel!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20uma%20landing%20page." target="_blank" rel="noopener">Falar comigo</a></div>
 <div class="top" id="topD" hidden><button class="tab" data-back>← Portfólio</button><div class="tabs" id="tabs"></div><a class="btn sm own" id="own" target="_blank" rel="noopener">Quero a minha</a></div>
 <div id="home">
-<header class="hh"><div class="w"><div class="rv"><p class="k"><span class="dot"></span>DESENVOLVIMENTO WEB · DESIGN DE INTERFACES</p><h1>Sites pensados para <em>negócios reais.</em></h1><p class="lead">Desenvolvo experiências digitais sob medida: identidade visual, estrutura clara e jornadas que facilitam o contato entre empresas e clientes.</p><div class="row"><a class="btn" href="#" data-t="projetos">Ver projetos</a><a class="btn ghost" href="https://wa.me/5511954464454?text=Ol%C3%A1%20Gabriel!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20uma%20landing%20page." target="_blank" rel="noopener">Falar no WhatsApp</a></div></div><aside class="hero-panel rv"><div class="panel-top"><span></span><span></span><span></span><small>WEB / SELECTED WORK</small></div><div class="panel-grid"><div class="panel-main"><small>PROJETO EM FOCO</small><strong>Experiências<br>que conectam.</strong><span>Estratégia · Interface · Código</span></div><div class="panel-side"><b>05</b><span>conceitos<br>de landing page</span><i>GH / 2026</i></div></div><div class="panel-bottom"><span>DESIGN RESPONSIVO</span><span>DESENVOLVIMENTO WEB</span><span>CONVERSÃO</span></div></aside></div></header>
+<header class="hh"><div class="w"><div class="rv"><p class="k"><span class="dot"></span>DESENVOLVIMENTO WEB · DESIGN DE INTERFACES</p><h1>Sites pensados para <em>negócios reais.</em></h1><p class="lead">Desenvolvo experiências digitais sob medida: identidade visual, estrutura clara e jornadas que facilitam o contato entre empresas e clientes.</p><div class="row"><a class="btn" href="#" data-t="projetos">Ver projetos</a><a class="btn ghost" href="https://wa.me/5511954464454?text=Ol%C3%A1%20Gabriel!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20uma%20landing%20page." target="_blank" rel="noopener">Falar no WhatsApp</a></div></div><aside class="hero-panel rv"><div class="panel-top"><span></span><span></span><span></span><small>WEB / SELECTED WORK</small></div><div class="panel-grid"><div class="panel-main"><small>PROJETO EM FOCO</small><strong>Experiências<br>que conectam.</strong><span>Estratégia · Interface · Código</span></div><div class="panel-side"><b>09</b><span>projetos<br>em destaque</span><i>GH / 2026</i></div></div><div class="panel-bottom"><span>DESIGN RESPONSIVO</span><span>DESENVOLVIMENTO WEB</span><span>CONVERSÃO</span></div></aside></div></header>
 <section class="w sec" id="projetos"><p class="k">01 / SELEÇÃO DE PROJETOS</p><h2>Uma identidade para cada negócio.</h2><p class="s2">Cinco conceitos independentes. Cada projeto parte do contexto do segmento — não de um template replicado.</p><div class="g3" id="pj"></div><p class="s2" style="margin-top:20px">Projetos de dados e análise: <a class="lk" href="https://github.com/gaherrera00?tab=repositories" target="_blank" rel="noopener">github.com/gaherrera00</a></p></section>
-<section class="w sec" id="processo"><p class="k">02 / PROCESSO</p><h2>Da estratégia à publicação.</h2><div class="g3" style="margin-top:24px"><div class="card rv"><i>01</i><h3>Conversa e diagnóstico</h3><p>Entendo seu negócio, seu cliente ideal e o que faz o telefone tocar hoje.</p></div><div class="card rv"><i>02</i><h3>Copy e design sob medida</h3><p>Título, ofertas e prova social escritos para o seu nicho, em layout profissional e responsivo.</p></div><div class="card rv"><i>03</i><h3>No ar e funcionando</h3><p>Página pronta para publicar, com WhatsApp, telefone e mapa a um toque.</p></div></div></section>
-<section class="w sec" id="formacao"><div class="g2"><div><p class="k">03 / TRAJETÓRIA</p><h2>Formação</h2><div class="tl"><div><small>Jan/2027 – 2031 · Em andamento</small><h3>Ciência da Computação</h3><p>Instituto Mauá de Tecnologia</p></div><div><small>Jan/2025 – Dez/2026 · Concluído</small><h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3><p>SENAI</p></div><div><small>2024 – 2025 · Concluído</small><h3>Técnico em Desenvolvimento de Sistemas</h3><p>SENAI</p></div></div></div><div><p class="k">EXPERIÊNCIA</p><div class="tl"><div><small>Jan/2026 – Dez/2026</small><h3>Comandante do 2º Pelotão</h3><p>Tiro de Guerra 02-069. Coordenação de cerca de 25 integrantes, com liderança, disciplina e comunicação. Certificado de Destaque do Mês em agosto de 2026.</p></div></div></div></div></section>
-<section class="w sec" id="competencias"><p class="k">04 / STACK</p><h2>Tecnologias e ferramentas.</h2><div id="sk" style="margin-top:24px"></div></section>
-<section class="w sec" id="contato"><div class="card rv ctc"><p class="k">05 / CONTATO</p><h2>Vamos construir algo relevante?</h2><p class="s2">Conte o que você vende e para quem. Respondo com uma proposta de landing page. Também estou aberto a estágio em Tecnologia, Dados e Analytics.</p><div class="row"><a class="btn" href="https://wa.me/5511954464454?text=Ol%C3%A1%20Gabriel!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20uma%20landing%20page." target="_blank" rel="noopener">WhatsApp (11) 95446-4454</a><a class="btn ghost" href="mailto:gabriel.h.demarchi@gmail.com">E-mail</a><a class="btn ghost" href="https://www.linkedin.com/in/gabrielherrerademarchi" target="_blank" rel="noopener">LinkedIn</a><a class="btn ghost" href="https://github.com/gaherrera00" target="_blank" rel="noopener">GitHub</a></div></div></section>
+
+<section class="w sec app-projects" id="aplicacoes">
+  <p class="k">02 / SITES E APLICAÇÕES PUBLICADOS</p>
+  <h2>Projetos reais, com demonstrações funcionais.</h2>
+  <p class="s2">Sites e aplicações publicados, com propostas e experiências próprias. Explore cada demonstração ou consulte o código-fonte.</p>
+  <div class="app-grid">
+    <article class="pc rv">
+      <div class="app-shot sales" aria-label="Prévia ilustrativa do dashboard de vendas">
+        <div class="shot-top"><span>Sales intelligence</span><span>01 / 04</span></div>
+        <div class="shot-title">E-commerce<br>performance</div>
+        <div class="shot-kpis"><span>Receita<b>R$ 683k</b></span><span>Pedidos<b>150</b></span><span>Ticket médio<b>R$ 4,5k</b></span></div>
+        <div class="shot-bars" aria-hidden="true"><i style="height:28%"></i><i style="height:48%"></i><i style="height:38%"></i><i style="height:72%"></i><i style="height:58%"></i><i style="height:88%"></i><i style="height:68%"></i><i style="height:100%"></i></div>
+      </div>
+      <div class="pb">
+        <small>Python · Análise de dados</small>
+        <h3>Dashboard de Vendas E-commerce</h3>
+        <p>Dashboard interativo com KPIs de receita, lucro, margem e ticket médio, além de filtros por período, categoria, produto, estado e forma de pagamento.</p>
+        <div class="tg"><i>Python</i><i>Pandas</i><i>Streamlit</i><i>Plotly</i></div>
+        <div class="app-actions"><a class="btn sm" href="https://dashboardvendas-maojhuep7h2gpxl8sjfkhf.streamlit.app/" target="_blank" rel="noopener">Abrir demonstração ↗</a><a class="btn sm code" href="https://github.com/gaherrera00/dashboard-vendas-ecommerce" target="_blank" rel="noopener">Código ↗</a></div>
+      </div>
+    </article>
+    <article class="pc rv">
+      <div class="app-shot environment" aria-label="Prévia ilustrativa do painel de alerta ambiental">
+        <div class="shot-top"><span>Environmental monitor</span><span>02 / 04</span></div>
+        <div class="shot-title">Condições do<br>ambiente</div>
+        <div class="shot-kpis"><span>Temperatura<b>°C</b></span><span>Qualidade do ar<b>AQI</b></span><span>Índice UV<b>UV</b></span></div>
+        <div class="shot-bars" aria-hidden="true"><i style="height:42%"></i><i style="height:58%"></i><i style="height:76%"></i><i style="height:54%"></i><i style="height:86%"></i><i style="height:65%"></i><i style="height:92%"></i><i style="height:72%"></i></div>
+      </div>
+      <div class="pb">
+        <small>Python · APIs em tempo real</small>
+        <h3>Alerta Ambiental</h3>
+        <p>Consulta condições climáticas, qualidade do ar e índice UV de uma cidade, interpreta fatores de risco e apresenta orientações práticas para o dia.</p>
+        <div class="tg"><i>Python</i><i>Streamlit</i><i>APIs REST</i><i>Dados ambientais</i></div>
+        <div class="app-actions"><a class="btn sm" href="https://alerta-ambiental-3r9phucbyvoenqpatxxsvm.streamlit.app/" target="_blank" rel="noopener">Abrir demonstração ↗</a><a class="btn sm code" href="https://github.com/gaherrera00/alerta-ambiental" target="_blank" rel="noopener">Código ↗</a></div>
+      </div>
+    </article>
+    <article class="pc rv">
+      <div class="app-shot doceria" aria-label="Prévia ilustrativa do site Doces JAE">
+        <div class="shot-top"><span>DOCES JAE</span><span>03 / 04</span></div>
+        <div class="doceria-preview">
+          <div class="doceria-copy"><small>FEITO COM CARINHO</small><b>Um doce momento<br>começa aqui.</b><span>Conheça nossos produtos</span></div>
+          <div class="doceria-sweets"><i>🍰</i><i>🧁</i><i>🍓</i></div>
+        </div>
+        <div class="doceria-nav"><span>INÍCIO</span><span>PRODUTOS</span><span>ENCOMENDAS</span><span>CONTATO</span></div>
+      </div>
+      <div class="pb">
+        <small>React · Site institucional e catálogo</small>
+        <h3>Doces JAE</h3>
+        <p>Site para doceria com navegação entre página inicial, catálogo de produtos, contatos e encomendas. Projeto desenvolvido com React e React Router.</p>
+        <div class="tg"><i>React</i><i>JavaScript</i><i>Vite</i><i>React Router</i><i>CSS</i></div>
+        <div class="app-actions"><a class="btn sm" href="https://site-facul-virid.vercel.app/" target="_blank" rel="noopener">Abrir demonstração ↗</a><a class="btn sm code" href="https://github.com/gaherrera00/Doceria-Jae" target="_blank" rel="noopener">Código ↗</a></div>
+      </div>
+    </article>
+    <article class="pc rv">
+      <div class="app-shot barber" aria-label="Prévia ilustrativa do sistema G2 Barbearia">
+        <div class="shot-top"><span>G2 BARBEARIA</span><span>04 / 04</span></div>
+        <div class="barber-preview">
+          <div><small>GESTÃO DA BARBEARIA</small><b>Agenda &<br>atendimentos</b><span>PAINEL DE CONTROLE</span></div>
+          <div class="barber-panel"><small>PRÓXIMOS HORÁRIOS</small><i>09:00 <b>Cliente</b></i><i>10:30 <b>Cliente</b></i><i>13:00 <b>Cliente</b></i></div>
+        </div>
+        <div class="barber-footer"><span>SERVIÇOS</span><span>CLIENTES</span><span>AGENDA</span></div>
+      </div>
+      <div class="pb">
+        <small>Next.js · Sistema de gestão</small>
+        <h3>G2 Barbearia</h3>
+        <p>Plataforma web para organizar serviços, clientes, agenda e atendimentos, com interface responsiva e fluxo administrativo para a operação da barbearia.</p>
+        <div class="tg"><i>Next.js</i><i>React</i><i>JavaScript</i><i>Bootstrap</i><i>React Calendar</i></div>
+        <div class="app-actions"><a class="btn sm" href="https://barbearia-g2-sistema.vercel.app/" target="_blank" rel="noopener">Abrir demonstração ↗</a><a class="btn sm code" href="https://github.com/gaherrera00/barbearia-g2-sistema" target="_blank" rel="noopener">Código ↗</a></div>
+      </div>
+    </article>
+  </div>
+  <p class="s2" style="margin-top:22px;margin-bottom:0">Mais projetos e repositórios: <a class="lk" href="https://github.com/gaherrera00?tab=repositories" target="_blank" rel="noopener">github.com/gaherrera00 ↗</a></p>
+</section>
+<section class="w sec" id="processo"><p class="k">03 / PROCESSO</p><h2>Da estratégia à publicação.</h2><div class="g3" style="margin-top:24px"><div class="card rv"><i>01</i><h3>Conversa e diagnóstico</h3><p>Entendo seu negócio, seu cliente ideal e o que faz o telefone tocar hoje.</p></div><div class="card rv"><i>02</i><h3>Copy e design sob medida</h3><p>Título, ofertas e prova social escritos para o seu nicho, em layout profissional e responsivo.</p></div><div class="card rv"><i>03</i><h3>No ar e funcionando</h3><p>Página pronta para publicar, com WhatsApp, telefone e mapa a um toque.</p></div></div></section>
+<section class="w sec" id="formacao"><div class="g2"><div><p class="k">04 / TRAJETÓRIA</p><h2>Formação</h2><div class="tl"><div><small>Jan/2027 – 2031 · Em andamento</small><h3>Ciência da Computação</h3><p>Instituto Mauá de Tecnologia</p></div><div><small>Jan/2025 – Dez/2026 · Concluído</small><h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3><p>SENAI</p></div><div><small>2024 – 2025 · Concluído</small><h3>Técnico em Desenvolvimento de Sistemas</h3><p>SENAI</p></div></div></div><div><p class="k">EXPERIÊNCIA</p><div class="tl"><div><small>Jan/2026 – Dez/2026</small><h3>Comandante do 2º Pelotão</h3><p>Tiro de Guerra 02-069. Coordenação de cerca de 25 integrantes, com liderança, disciplina e comunicação. Certificado de Destaque do Mês em agosto de 2026.</p></div></div></div></div></section>
+<section class="w sec" id="competencias"><p class="k">05 / STACK</p><h2>Tecnologias e ferramentas.</h2><div id="sk" style="margin-top:24px"></div></section>
+<section class="w sec" id="contato"><div class="card rv ctc"><p class="k">06 / CONTATO</p><h2>Vamos construir algo relevante?</h2><p class="s2">Conte o que você vende e para quem. Respondo com uma proposta de landing page. Também estou aberto a estágio em Tecnologia, Dados e Analytics.</p><div class="row"><a class="btn" href="https://wa.me/5511954464454?text=Ol%C3%A1%20Gabriel!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20uma%20landing%20page." target="_blank" rel="noopener">WhatsApp (11) 95446-4454</a><a class="btn ghost" href="mailto:gabriel.h.demarchi@gmail.com">E-mail</a><a class="btn ghost" href="https://www.linkedin.com/in/gabrielherrerademarchi" target="_blank" rel="noopener">LinkedIn</a><a class="btn ghost" href="https://github.com/gaherrera00" target="_blank" rel="noopener">GitHub</a></div></div></section>
 <p class="demo" style="padding-bottom:96px">© 2026 Gabriel Herrera Demarchi · São Caetano do Sul, SP</p>
 </div>
 <div id="app"></div>
