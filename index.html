@@ -3,230 +3,87 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#111315">
+<meta name="theme-color" content="#0b0d0f">
 <title>Gabriel Herrera — Web Design & Desenvolvimento</title>
-<meta name="description" content="Portfólio de Gabriel Herrera. Landing pages sob medida para negócios locais, com estratégia, identidade visual e foco em conversão.">
-<meta name="claude:search" content="Portfólio de Gabriel Herrera, tecnólogo em ADS de São Caetano do Sul que cria landing pages para negócios locais, com cinco modelos de demonstração: clínica odontológica, oficina mecânica, personal trainer, contabilidade e cafeteria. Cada modelo tem hero, prova social, serviços, depoimentos, preços, garantia e WhatsApp. Também conhecido como showcase de sites para pequenos negócios.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=DM+Sans:wght@400;500;600;700;800&amp;family=Fraunces:ital,wght@0,600;1,500&amp;family=Inter:wght@400;600;800&amp;display=swap">
+<meta name="description" content="Portfólio de Gabriel Herrera. Landing pages sob medida para negócios locais.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,wght@0,600;1,500&family=Inter:wght@400;500;600;700&display=swap">
 <style>
-:root{--bg:#f4f6f9;--fg:#0f172a;--mut:#566074;--card:#fff;--line:#e3e7ee;--sh:0 1px 2px rgba(15,23,42,.05),0 10px 28px rgba(15,23,42,.07);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b0f17;--fg:#e8ecf3;--mut:#9aa5b8;--card:#141a26;--line:#253047;--sh:0 10px 28px rgba(0,0,0,.4)}}
-:root[data-theme=dark]{--bg:#0b0f17;--fg:#e8ecf3;--mut:#9aa5b8;--card:#141a26;--line:#253047;--sh:0 10px 28px rgba(0,0,0,.4)}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
+/* ===== BASE ===== */
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#0f172a;z-index:50}
-.t-odo{--c:#0f766e;--cd:#0a3f3b;--acc:#fbbf24}
-.t-mec{--c:#b91c1c;--cd:#111827;--acc:#facc15}
-.t-per{--c:#c2410c;--cd:#2a1208;--acc:#a3e635}
-.t-con{--c:#1d4ed8;--cd:#0b1f4d;--acc:#34d399}
-.t-caf{--c:#7a4a2b;--cd:#2b170d;--acc:#f3d9a4}
-.sk{position:absolute;left:-999px}.sk:focus{left:8px;top:8px;z-index:99;background:#fff;color:#000;padding:8px;border-radius:8px}
-.demo a{color:var(--fg)}
-.pg{--ct:color-mix(in srgb,var(--c) 72%,var(--fg))}
-.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;height:58px;background:#0f172a;color:#fff;display:flex;align-items:center;gap:10px;padding:0 12px;overflow-x:auto}
-.top .br{white-space:nowrap;font-size:14px}.tabs{display:flex;gap:6px}
-.tab{min-height:38px;padding:0 14px;border-radius:999px;border:0;background:rgba(255,255,255,.1);color:#fff;font:600 14px Inter,system-ui,sans-serif;cursor:pointer;white-space:nowrap}
-.tab.on{background:#34d399;color:#052e16}
-.own{margin-left:auto;white-space:nowrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:12px;border:0;background:var(--acc,#34d399);color:#111;font:800 16px Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.22);transition:transform .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn.ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4);box-shadow:none}
-.btn.sm{min-height:40px;padding:0 14px;font-size:14px}
-.w{max-width:1080px;margin:0 auto;padding:0 20px}
-.sec{padding-top:64px;scroll-margin-top:130px}
-h1,h2,h3{margin:0}
-h2{font-size:clamp(24px,4vw,34px);line-height:1.15;letter-spacing:-.01em;margin-bottom:8px}
-.s2{color:var(--mut);margin:0 0 24px}
-.sub{position:sticky;top:calc(env(safe-area-inset-top,0px) + 58px);z-index:30;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:6px;padding:8px 14px;overflow-x:auto}
-.sub b{margin-right:8px;white-space:nowrap;font-size:14px}
-.sub a:not(.btn){padding:8px 12px;border-radius:999px;color:var(--mut);text-decoration:none;font-size:14px;font-weight:600;white-space:nowrap}
-.sub a.on{background:color-mix(in srgb,var(--c) 14%,var(--card));color:var(--ct)}
-.sub .btn{margin-left:auto;white-space:nowrap;background:var(--c);color:#fff;box-shadow:none}
-@media(max-width:640px){.sub b{display:none}}
-.hero{background:linear-gradient(135deg,var(--cd),var(--c));color:#fff;padding:56px 0 100px}
-.hg{display:grid;gap:36px;align-items:center}
-@media(min-width:820px){.hg{grid-template-columns:1.15fr .85fr}}
-.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:rgba(255,255,255,.14);padding:6px 12px;border-radius:999px;margin-bottom:16px}
-h1{font-size:clamp(32px,6vw,54px);line-height:1.07;letter-spacing:-.02em}
-h1 em{font-style:normal;color:var(--acc)}
-.lead{font-size:18px;opacity:.92;margin:16px 0 24px;max-width:560px}
-.row{display:flex;flex-wrap:wrap;gap:12px}.row.c{justify-content:center}
-.micro{font-size:14px;opacity:.85;margin:16px 0 0}
-.art{position:relative;width:100%;max-width:360px;aspect-ratio:1;margin:0 auto;border-radius:28px;background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.28),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.28);display:grid;place-items:center}
-.big{font-size:112px;filter:drop-shadow(0 12px 20px rgba(0,0,0,.3))}
-.chip{position:absolute;background:#fff;color:#111;font-size:13px;font-weight:700;padding:8px 12px;border-radius:999px;box-shadow:var(--sh)}
-.c1{top:16px;left:8px}.c2{bottom:20px;right:8px}
-.proof{margin-top:-56px;position:relative;display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--sh);padding:0}
-@media(min-width:760px){.proof{grid-template-columns:repeat(4,1fr)}}
-.proof div{background:var(--card);padding:18px 12px;text-align:center}
-.proof b{display:block;font-size:26px;color:var(--ct);line-height:1.1}.proof span{font-size:13px;color:var(--mut)}
-.g4,.g3{display:grid;gap:16px}
-.g4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--sh);margin:0}
-.card i{font-style:normal;font-size:26px;display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:color-mix(in srgb,var(--c) 13%,var(--card));margin-bottom:12px}
-.card h3{font-size:18px;margin-bottom:6px}.card p{margin:0;color:var(--mut);font-size:15px}
-.dif{background:linear-gradient(135deg,var(--cd),var(--c));color:#fff;border-radius:24px;padding:32px;display:grid;gap:28px}
-@media(min-width:820px){.dif{grid-template-columns:1.2fr .8fr;padding:44px}}
-.dif ul{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}
-.dif li::before{content:"✓ ";color:var(--acc);font-weight:800}
-.nums div{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.2)}.nums div:last-child{border:0}
-.nums b{display:block;font-size:32px;color:var(--acc);line-height:1.1}.nums span{font-size:14px;opacity:.9}
-.who{display:flex;gap:12px;align-items:center;margin-bottom:12px}.who small{display:block;color:var(--mut)}
-.av{width:44px;height:44px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
-.st{color:#f5a623;letter-spacing:2px;font-size:14px}
-blockquote{margin:6px 0 0;font-size:15px}
-.res{display:inline-block;margin-top:14px;font-size:13px;font-weight:800;color:var(--ct);background:color-mix(in srgb,var(--c) 12%,var(--card));padding:6px 10px;border-radius:999px}
-.plan{position:relative}
-.plan.f{border:2px solid var(--c)}
-.badge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--c);color:#fff;font-size:12px;font-weight:800;padding:4px 12px;border-radius:999px;white-space:nowrap}
-.pr{font-size:34px;font-weight:800;margin:6px 0;color:var(--ct)}.pr small{font-size:14px;color:var(--mut);font-weight:600}
-.plan ul{list-style:none;padding:0;margin:14px 0 18px;display:grid;gap:6px;font-size:15px}
-.plan li::before{content:"✓ ";color:var(--ct);font-weight:800}
-.card .btn{width:100%;background:var(--c);color:#fff;box-shadow:none}
-.gar{display:flex;gap:18px;align-items:center;background:color-mix(in srgb,var(--c) 10%,var(--card));border:2px dashed var(--c);border-radius:20px;padding:24px}
-.gar>span{font-size:44px}.gar h2{font-size:22px}.gar p{margin:0;color:var(--mut)}
-.fin{margin-top:64px;background:linear-gradient(135deg,var(--cd),var(--c));color:#fff;text-align:center;padding:64px 0}
-.fin p{max-width:560px;margin:0 auto 24px;opacity:.92}.fin .addr{margin:24px auto 6px;font-weight:600}.fin .seo{font-size:12px;opacity:.65;margin:0 auto}
-.rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}.rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:45;background:#25d366;color:#052e16;font-weight:800;min-height:54px;padding:0 18px;border-radius:999px;display:flex;align-items:center;gap:8px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.3)}
-.demo{padding:24px 20px 96px;text-align:center;font-size:13px;color:var(--mut)}
-dialog{border:0;border-radius:20px;padding:24px;width:min(92vw,420px);background:var(--card);color:var(--fg)}
-dialog::backdrop{background:rgba(0,0,0,.6)}
-dialog h3{font-size:20px}dialog p{color:var(--mut);margin:4px 0 12px}
-dialog input,dialog select{width:100%;min-height:48px;margin:6px 0;padding:0 12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:var(--bg);color:var(--fg)}
-dialog .btn{width:100%;background:var(--c);color:#fff;margin-top:8px}
-.x{float:right;background:none;border:0;color:var(--mut);font-size:20px;cursor:pointer;min-width:40px;min-height:40px}
+body{margin:0;font-family:Inter,system-ui,sans-serif;line-height:1.55}
 [hidden]{display:none!important}
-:root{--hm:#047857}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#171717;--card:#202020;--line:#303030;--mut:#a3a3a3;--hm:#34d399}}
-:root[data-theme=dark]{--bg:#171717;--card:#202020;--line:#303030;--mut:#a3a3a3;--hm:#34d399}
-.top{background:#171717}.nl{color:#d4d4d8;text-decoration:none;font-size:14px;font-weight:600;padding:8px 10px;white-space:nowrap}
-.k{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--hm);margin:0 0 12px}
-.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--hm);margin-right:10px;box-shadow:0 0 0 4px color-mix(in srgb,var(--hm) 25%,transparent)}
-.hh{padding:72px 0 8px}.hh .w{display:grid;gap:36px}
-@media(min-width:900px){.hh .w{grid-template-columns:1.4fr .6fr;align-items:center}}
-.hh h1{font-size:clamp(44px,9vw,84px);line-height:1;letter-spacing:-.035em}
-.hh .lead{color:var(--mut);font-size:19px;max-width:620px;margin:20px 0 28px}
-#home .btn{background:var(--hm);color:var(--bg);box-shadow:none}
-#home .btn.ghost{background:transparent;color:var(--fg);border:1px solid var(--line)}
-.st{display:grid;gap:16px}.st div{border-left:2px solid var(--hm);padding-left:14px}.st b{display:block;font-size:26px;line-height:1.2}.st span{color:var(--mut);font-size:14px}
-.lk{color:var(--hm);font-weight:600}
-.pc{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
-.pv{height:160px;display:grid;place-items:center;background:var(--hbg);color:var(--hfg);position:relative}
-.pv b{font-size:64px;font-family:var(--hf),serif;font-weight:var(--hw);line-height:1}.pv span{position:absolute;right:14px;bottom:10px;font-size:24px}
-.pv.ref{--hbg:linear-gradient(135deg,#3b2418,#7a4a2b);--hfg:#fff;--hf:Fraunces;--hw:600}
-.pb{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}.pb small{color:var(--hm);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:12px}
-.pb h3{font-size:20px}.pb p{margin:0;color:var(--mut);font-size:15px}.pb .btn{margin-top:auto;width:fit-content}
-.tg{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 10px}.tg i,.ch span{font-style:normal;font-size:12px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--mut)}
-.g2{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.tl{border-left:2px solid var(--line);padding-left:20px;display:grid;gap:22px}.tl h3{font-size:18px;margin:2px 0}.tl small{color:var(--hm);font-weight:700}.tl p{margin:0;color:var(--mut)}
-.ch{margin-bottom:20px}.ch h3{font-size:14px;color:var(--mut);margin-bottom:8px}.ch div{display:flex;flex-wrap:wrap;gap:8px}.ch span{font-size:14px;color:var(--fg);padding:6px 12px}
-.ctc{padding:36px}
-.pg{background:var(--bg);color:var(--fg)}
-.pg h1,.pg h2,.pg h3,.pg .pr,.pg .proof b,.pg .nums b{font-family:var(--hf),Inter,system-ui,sans-serif;font-weight:var(--hw)}
-.pg .card,.pg .dif,.pg .gar,.pg .proof,.pg .art{border-radius:var(--r)}
-.pg .btn{border-radius:var(--br);background:var(--bt);color:var(--bk);box-shadow:none}
-.pg .hero .btn:not(.ghost){background:var(--hb2);color:var(--hk)}
-.pg .fin .btn:not(.ghost){background:var(--acc);color:#111}
-.pg .hero .btn.ghost{background:transparent;color:var(--hfg);border:1px solid color-mix(in srgb,var(--hfg) 40%,transparent)}
-.pg .hero{background:var(--hbg);color:var(--hfg)}.pg h1 em{color:var(--em)}
-.pg .tag{background:color-mix(in srgb,var(--hfg) 10%,transparent);color:var(--hfg)}
-.pg .art{background:var(--ab);border:1px solid color-mix(in srgb,var(--hfg) 18%,transparent)}
-.pg .art::before{content:"";position:absolute;inset:22px;border:1px dashed color-mix(in srgb,var(--hfg) 24%,transparent);border-radius:50%}
-.pg .chip{background:var(--card);color:var(--fg)}
-.pg .dif{background:var(--dbg)}.pg .fin{background:var(--fbg)}
-.big{font-size:0;filter:none;display:grid;place-items:center;gap:6px}
-.big b{font-size:clamp(72px,16vw,110px);line-height:1;font-family:var(--hf),serif;font-weight:var(--hw);color:var(--hfg);letter-spacing:-.02em}.big small{font-size:34px}
-.t-odo{--bg:#f5faf9;--fg:#0c2a28;--card:#fff;--mut:#4f6769;--line:#d9eae7;--c:#0f766e;--cd:#0a3f3b;--acc:#fbbf24;--hbg:linear-gradient(180deg,#d8efeb,#f5faf9);--hfg:#0c2a28;--em:#0f766e;--hb2:#0f766e;--hk:#fff;--bt:#0f766e;--bk:#fff;--r:24px;--br:999px;--hf:Inter;--hw:800;--dbg:linear-gradient(135deg,#0a3f3b,#0f766e);--fbg:linear-gradient(135deg,#0a3f3b,#0f766e);--ab:#fff}
-.t-mec{--bg:#f2f2f0;--fg:#111;--card:#fff;--mut:#55575c;--line:#dcdcd8;--c:#c81e1e;--cd:#0d0f12;--acc:#facc15;--hbg:repeating-linear-gradient(135deg,#0d0f12 0 16px,#14171c 16px 32px);--hfg:#fff;--em:#facc15;--hb2:#facc15;--hk:#111;--bt:#c81e1e;--bk:#fff;--r:6px;--br:4px;--hf:"Barlow Condensed";--hw:800;--dbg:#0d0f12;--fbg:#0d0f12;--ab:rgba(255,255,255,.06)}
-.t-per{--bg:#0e0e10;--fg:#f4f4f5;--card:#18181b;--mut:#a1a1aa;--line:#2a2a30;--c:#f97316;--cd:#0e0e10;--acc:#f97316;--hbg:linear-gradient(120deg,#0e0e10 50%,#7c2d12);--hfg:#fff;--em:#f97316;--hb2:#f97316;--hk:#111;--bt:#f97316;--bk:#111;--r:14px;--br:10px;--hf:"Barlow Condensed";--hw:800;--dbg:#18181b;--fbg:linear-gradient(120deg,#18181b,#7c2d12);--ab:rgba(249,115,22,.12)}
-.t-con{--bg:#f7f8fa;--fg:#101828;--card:#fff;--mut:#52607a;--line:#e1e5ee;--c:#1e3a8a;--cd:#0b1f4d;--acc:#34d399;--hbg:linear-gradient(135deg,#0b1f4d,#1e3a8a);--hfg:#fff;--em:#7dd3fc;--hb2:#fff;--hk:#0b1f4d;--bt:#1e3a8a;--bk:#fff;--r:10px;--br:8px;--hf:Fraunces;--hw:600;--dbg:#0b1f4d;--fbg:#0b1f4d;--ab:rgba(255,255,255,.08)}
-.t-caf{--bg:#fbf6ee;--fg:#2b170d;--card:#fffdf8;--mut:#6b5646;--line:#eaddc8;--c:#7a4a2b;--cd:#2b170d;--acc:#f3d9a4;--hbg:#f1e3cb;--hfg:#2b170d;--em:#a0501f;--hb2:#2b170d;--hk:#f6ead4;--bt:#7a4a2b;--bk:#fff;--r:20px;--br:999px;--hf:Fraunces;--hw:600;--dbg:#2b170d;--fbg:#2b170d;--ab:rgba(122,74,43,.1)}
-.t-mec h1,.t-mec h2,.t-per h1,.t-per h2{text-transform:uppercase;letter-spacing:.01em}
-.t-mec h1,.t-per h1{font-size:clamp(42px,9vw,76px);line-height:1}.t-mec .card h3,.t-per .card h3{font-size:22px}
-.t-caf h1 em{font-style:italic}.t-odo .hero{border-radius:0 0 48px 48px}.t-per .hero{clip-path:polygon(0 0,100% 0,100% 94%,0 100%)}.t-per .dif{border:1px solid var(--line)}
+:root{--bg:#0b0d0f;--fg:#edf0ee;--mut:#909894;--card:#131618;--line:#232829;--hm:#c6e4cf;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{background:var(--bg);color:var(--fg);font-family:"DM Sans",Inter,system-ui,sans-serif;letter-spacing:-.011em;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0}
+.w{max-width:1200px;margin:0 auto;padding:0 28px}
+.sec{padding-top:110px}
+.k{font-size:11px;letter-spacing:.18em;color:var(--hm);font-weight:700;text-transform:uppercase;margin:0 0 20px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--hm);margin-right:10px;box-shadow:0 0 0 5px rgba(198,228,207,.12)}
+.sk{position:absolute;left:-999px}.sk:focus{left:8px;top:8px;z-index:99;background:#fff;color:#000;padding:8px;border-radius:8px}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
+.lk{color:var(--hm);text-decoration:none;font-weight:600}.lk:hover{text-decoration:underline}
 
-/* =========================
-   REFINAMENTO VISUAL 2026
-   Portfólio: editorial, minimalista e neutro.
-   Demos: identidades independentes por segmento.
-========================= */
-:root{--bg:#101214;--fg:#f2f3f2;--mut:#a0a5a3;--card:#191c1e;--line:#2b3032;--sh:0 18px 50px rgba(0,0,0,.22);--hm:#b5e3c4;color-scheme:dark}
-html{scroll-behavior:smooth;scroll-padding-top:88px}
-body{background:var(--bg);color:var(--fg);font-family:"DM Sans",Inter,system-ui,sans-serif;letter-spacing:-.012em}
-body::before{background:#101214}
-.top{height:72px;padding:0 max(24px,calc((100vw - 1160px)/2));background:rgba(16,18,20,.88);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.07);gap:28px}
-.top .br{font-size:15px;letter-spacing:-.04em;font-weight:800}
-.top .tabs{gap:4px}.nl{color:#aeb4b1;padding:9px 12px}.nl:hover{color:#fff}
-.own{background:#d8f3df!important;color:#14251a!important;border-radius:999px!important}
-.w{max-width:1160px;padding-left:28px;padding-right:28px}
-.sec{padding-top:104px;scroll-margin-top:84px}
-.hh{padding:112px 0 70px;position:relative;overflow:hidden}
-.hh::before{content:"";position:absolute;width:680px;height:680px;right:-250px;top:-360px;border:1px solid rgba(181,227,196,.12);border-radius:50%;box-shadow:0 0 0 70px rgba(181,227,196,.025),0 0 0 140px rgba(181,227,196,.02);pointer-events:none}
-.hh .w{position:relative;z-index:1;grid-template-columns:minmax(0,1.1fr) minmax(320px,.9fr);gap:70px}
-.k{font-size:11px;letter-spacing:.16em;color:#b5e3c4;margin-bottom:18px}
-.dot{background:#b5e3c4;box-shadow:0 0 0 5px rgba(181,227,196,.12)}
-.hh h1{max-width:760px;font-size:clamp(54px,7.6vw,94px);line-height:.98;letter-spacing:-.075em;font-weight:600}
-.hh h1 em{font-style:normal;color:#b5e3c4}
-.hh .lead{max-width:610px;color:#aeb5b1;font-size:18px;line-height:1.75;margin:26px 0 32px}
-#home .btn{min-height:52px;padding:0 22px;border-radius:999px;background:#d8f3df;color:#14251a;font-size:14px;font-weight:700}
-#home .btn.ghost{background:transparent;color:#e8ece9;border-color:#3a4240}
-.hero-panel{min-height:330px;border:1px solid #343c38;border-radius:22px;background:radial-gradient(circle at 78% 12%,rgba(181,227,196,.13),transparent 36%),linear-gradient(145deg,#202725,#151918 68%);padding:18px;box-shadow:0 28px 70px rgba(0,0,0,.25);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative}
-.hero-panel::after{content:"";position:absolute;width:230px;height:230px;border:1px solid rgba(181,227,196,.15);border-radius:50%;right:-65px;bottom:22px;box-shadow:0 0 0 26px rgba(181,227,196,.025),0 0 0 54px rgba(181,227,196,.02)}
-.panel-top{display:flex;align-items:center;gap:6px;color:#87928c}.panel-top>span{width:7px;height:7px;border-radius:50%;background:#59645e}.panel-top small{margin-left:auto;font-size:9px;letter-spacing:.16em}
+/* ===== PORTFÓLIO ===== */
+.top{position:sticky;top:0;z-index:40;height:76px;display:flex;align-items:center;gap:30px;padding:0 max(24px,calc((100vw - 1200px)/2));background:rgba(11,13,15,.86);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,.06);color:#fff;overflow-x:auto}
+.top .br{white-space:nowrap;font-size:16px;font-weight:700;letter-spacing:-.05em;color:#fff}
+.tabs{display:flex;gap:2px}
+.nl{color:#9aa29e;text-decoration:none;font-size:13px;font-weight:500;padding:9px 14px;border-radius:8px;transition:color .18s,background .18s;white-space:nowrap}
+.nl:hover{color:#fff;background:rgba(255,255,255,.055)}
+.own{margin-left:auto;white-space:nowrap;background:#d8f3df!important;color:#0a1810!important;font-size:13px!important;font-weight:700!important;min-height:40px!important;padding:0 18px!important;border-radius:999px!important}
+.tab{min-height:36px;padding:0 14px;border-radius:999px;font-size:12px;font-weight:600;background:rgba(255,255,255,.07);color:#cfd6d2;border:0;cursor:pointer;white-space:nowrap}
+.tab.on{background:#d8f3df;color:#0a1810}
+#topD{background:#0e1011;border-bottom:1px solid rgba(255,255,255,.07)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;border:0;font:700 14px Inter,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.sm{min-height:40px;padding:0 16px;font-size:13px}
+#home .btn{background:#d8f3df;color:#0a1810}
+#home .btn:hover{box-shadow:0 12px 30px rgba(216,243,223,.22)}
+#home .btn.ghost{background:transparent;color:#e8ece9;border:1px solid #333b38}
+#home .btn.ghost:hover{background:rgba(255,255,255,.05);box-shadow:none}
+.hh{padding:124px 0 78px;position:relative;overflow:hidden}
+.hh::before{content:"";position:absolute;width:760px;height:760px;right:-280px;top:-420px;border:1px solid rgba(198,228,207,.1);border-radius:50%;box-shadow:0 0 0 80px rgba(198,228,207,.02),0 0 0 160px rgba(198,228,207,.015);pointer-events:none}
+.hh .w{position:relative;z-index:1;display:grid;gap:64px;grid-template-columns:minmax(0,1.08fr) minmax(320px,.92fr);align-items:center}
+.hh h1{max-width:780px;font-size:clamp(54px,7.4vw,96px);line-height:.96;letter-spacing:-.08em;font-weight:600}
+.hh h1 em{font-style:normal;color:#c6e4cf}
+.hh .lead{max-width:620px;color:#a8b0ab;font-size:18px;line-height:1.78;margin:28px 0 34px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.hero-panel{min-height:340px;border:1px solid #2c3531;border-radius:22px;background:radial-gradient(circle at 78% 12%,rgba(198,228,207,.12),transparent 36%),linear-gradient(145deg,#1b2320,#111514 68%);padding:18px;box-shadow:0 28px 70px rgba(0,0,0,.35);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative}
+.hero-panel::after{content:"";position:absolute;width:230px;height:230px;border:1px solid rgba(198,228,207,.14);border-radius:50%;right:-65px;bottom:22px;box-shadow:0 0 0 26px rgba(198,228,207,.02),0 0 0 54px rgba(198,228,207,.015)}
+.panel-top{display:flex;align-items:center;gap:6px;color:#87928c}.panel-top>span{width:7px;height:7px;border-radius:50%;background:#59645e}.panel-top small{margin-left:auto;font-size:9px;letter-spacing:.16em;color:#7d8a83}
 .panel-grid{display:grid;grid-template-columns:1fr auto;align-items:end;gap:12px;padding:34px 18px;position:relative;z-index:1}
-.panel-main small{display:block;color:#b5e3c4;font-size:9px;letter-spacing:.16em;margin-bottom:14px}.panel-main strong{display:block;font-size:clamp(34px,4vw,52px);line-height:.98;letter-spacing:-.065em;font-weight:600}.panel-main>span{display:block;margin-top:18px;color:#9aa59f;font-size:12px}
-.panel-side{border-left:1px solid #46514a;padding-left:18px;display:grid;gap:4px}.panel-side b{font-size:54px;line-height:1;color:#b5e3c4;font-weight:500;letter-spacing:-.06em}.panel-side span{font-size:11px;line-height:1.4;color:#aeb8b1}.panel-side i{font-style:normal;color:#69756e;font-size:9px;letter-spacing:.12em;margin-top:16px}
-.panel-bottom{border-top:1px solid #343d37;padding:14px 5px 2px;display:flex;justify-content:space-between;gap:8px;color:#8c9991;font-size:8px;letter-spacing:.12em;position:relative;z-index:1}
-#projetos{padding-top:76px}h2{font-size:clamp(30px,4.5vw,48px);letter-spacing:-.055em;font-weight:600;line-height:1.08;margin-bottom:14px}
-.s2{color:#969f9a;max-width:690px;line-height:1.7;font-size:15px;margin-bottom:30px}
-.g3{gap:18px}.g3[style]{margin-top:32px!important}
-.pc{background:#181c1b;border:1px solid #303835;border-radius:18px;transition:transform .25s,border-color .25s,box-shadow .25s;min-height:100%;box-shadow:none}
-.pc:hover{transform:translateY(-5px);border-color:#718b79;box-shadow:0 22px 50px rgba(0,0,0,.25)}
-.pv{height:190px;overflow:hidden}.pv b{font-size:76px!important}.pv span{font-size:30px!important}
-.pb{padding:24px;gap:10px}.pb small{font-size:10px;letter-spacing:.14em}.pb h3{font-size:22px;letter-spacing:-.04em}.pb p{font-size:14px;line-height:1.65;color:#a4ada7;min-height:68px}
-.tg i{border-color:#343d38;color:#aeb8b1;font-size:10px;letter-spacing:.02em}
-.pb .btn{margin-top:14px;width:100%!important;justify-content:space-between;border-radius:999px!important;background:#d8f3df!important;color:#14251a!important;font-size:13px!important}
-#home .card{background:#181c1b;border:1px solid #303835;border-radius:18px;box-shadow:none;padding:26px}
-#home .card i{background:#26352c;color:#c5e9cf;border-radius:12px;width:42px;height:42px;font-size:15px;font-weight:700}
-#home .card h3{font-size:18px;letter-spacing:-.035em;margin-bottom:8px}#home .card p{color:#9da7a1;line-height:1.7}
-.tl{border-color:#343d38}.tl h3{font-size:19px;letter-spacing:-.035em}.tl p{color:#9da7a1;line-height:1.7}.tl small{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#b5e3c4}
-.ch h3{color:#aeb8b1;letter-spacing:.04em;text-transform:uppercase;font-size:11px}.ch span{background:#191e1b;border-color:#303a33;color:#d5ded8}
-.ctc{padding:clamp(28px,5vw,54px)!important}.ctc .s2{margin-top:12px}
-#home .demo{color:#68736d;border-top:1px solid #252b28;margin-top:90px;padding-top:30px}
-.lk{color:#b5e3c4;text-decoration:none}.lk:hover{text-decoration:underline}
-
-/* Projetos reais do GitHub */
-.app-projects{padding-top:38px}
+.panel-main small{display:block;color:#c6e4cf;font-size:9px;letter-spacing:.16em;margin-bottom:14px}
+.panel-main strong{display:block;font-size:clamp(34px,4vw,52px);line-height:.98;letter-spacing:-.065em;font-weight:600}
+.panel-main>span{display:block;margin-top:18px;color:#9aa59f;font-size:12px}
+.panel-side{border-left:1px solid #2c3531;padding-left:18px;display:grid;gap:4px}
+.panel-side b{font-size:54px;line-height:1;color:#c6e4cf;font-weight:500;letter-spacing:-.06em}
+.panel-side span{font-size:11px;line-height:1.4;color:#aeb8b1}
+.panel-side i{font-style:normal;color:#5b6761;font-size:9px;letter-spacing:.12em;margin-top:16px}
+.panel-bottom{border-top:1px solid #2c3531;padding:14px 5px 2px;display:flex;justify-content:space-between;gap:8px;color:#7d8a83;font-size:8px;letter-spacing:.12em;position:relative;z-index:1}
+#projetos{padding-top:80px}
+#home h2{font-size:clamp(30px,4.4vw,50px);letter-spacing:-.06em;font-weight:600;line-height:1.06;margin-bottom:16px}
+#home .s2{color:#8f9893;max-width:700px;line-height:1.75;font-size:15px;margin-bottom:32px}
+.g3,.g4{display:grid;gap:18px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .28s,border-color .28s,box-shadow .28s}
+.pc:hover{transform:translateY(-6px);border-color:#3f4a43;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.pv{display:flex;flex-direction:column;background:var(--card);overflow:hidden;position:relative}
+.pv-bar{display:flex;align-items:center;gap:5px;padding:10px 12px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.03)}
+.pv-bar i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.18)}
+.pv-bar span{margin-left:8px;font-size:10px;color:var(--mut);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pv-body{flex:1;min-height:150px;display:grid;place-items:center;position:relative;background:var(--hbg);color:var(--hfg)}
+.pv-body b{font-size:64px;font-family:var(--hf),serif;font-weight:var(--hw);line-height:1}
+.pv-body span{position:absolute;right:16px;bottom:12px;font-size:26px}
+.pv.ref{--hbg:linear-gradient(135deg,#3b2418,#7a4a2b);--hfg:#fff;--hf:Fraunces;--hw:600}
+.pb{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pb small{color:#c6e4cf;font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:10px}
+.pb h3{font-size:21px;letter-spacing:-.04em}.pb p{margin:0;color:#9aa39e;font-size:14px;line-height:1.65;min-height:66px}
+.tg{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 10px}
+.tg i{font-style:normal;font-size:10px;padding:4px 10px;border:1px solid #2c3531;border-radius:999px;color:#a9b2ad}
+.pb .btn{margin-top:14px;width:100%!important;justify-content:space-between;font-size:13px!important}
 .app-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
-.app-shot{height:190px;padding:18px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;border-bottom:1px solid #303835}
-.app-shot.sales{background:radial-gradient(circle at 80% 10%,rgba(72,160,130,.28),transparent 36%),linear-gradient(135deg,#142a27,#101917)}
-.app-shot.environment{background:radial-gradient(circle at 80% 10%,rgba(80,170,220,.25),transparent 36%),linear-gradient(135deg,#102638,#101a25)}
-
-.app-shot.doceria{background:radial-gradient(circle at 78% 22%,rgba(255,226,193,.5),transparent 30%),linear-gradient(135deg,#f5dfd0,#f7eee5);border-bottom-color:#ead5c5;color:#4a2e2a}
-.app-shot.doceria .shot-top{color:#6d4038;font-weight:800}
-.doceria-preview{display:flex;align-items:center;justify-content:space-between;gap:12px;flex:1;padding:8px 4px}
-.doceria-copy{display:flex;flex-direction:column;gap:5px;color:#583a32}
-.doceria-copy small{font-size:8px;letter-spacing:.16em;font-weight:800;color:#9b6b5d}
-.doceria-copy b{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.02;letter-spacing:-.04em}
-.doceria-copy span{font-size:9px;color:#8a6258}
-.doceria-sweets{display:flex;flex-direction:column;gap:2px;transform:rotate(-7deg)}
-.doceria-sweets i{font-style:normal;font-size:29px;filter:drop-shadow(0 5px 5px rgba(80,45,35,.15))}
-.doceria-nav{display:flex;gap:12px;color:#815b50;font-size:8px;font-weight:800;letter-spacing:.08em}
-.app-shot.barber{background:radial-gradient(circle at 78% 20%,rgba(180,143,73,.2),transparent 34%),linear-gradient(135deg,#171614,#090909);border-bottom-color:#3e3424}
-.app-shot.barber .shot-top{color:#d9c08a;font-weight:800}
-.barber-preview{display:grid;grid-template-columns:1fr 1.1fr;gap:12px;align-items:center;flex:1;padding:8px 2px}
-.barber-preview>div:first-child{display:flex;flex-direction:column;gap:5px}
-.barber-preview small{font-size:8px;letter-spacing:.12em;color:#bca16c}
-.barber-preview>div:first-child b{font-size:23px;line-height:1.02;letter-spacing:-.04em;color:#f5f0e5}
-.barber-preview>div:first-child span{font-size:8px;letter-spacing:.1em;color:#9b927e}
-.barber-panel{display:flex;flex-direction:column;gap:5px;padding:9px;background:rgba(255,255,255,.055);border:1px solid rgba(207,177,115,.22);border-radius:8px}
-.barber-panel i{display:flex;justify-content:space-between;padding-top:4px;border-top:1px solid rgba(255,255,255,.1);font-size:9px;font-style:normal;color:#d5c9ae}
-.barber-panel i b{font-size:9px;color:#fff}
-.barber-footer{display:flex;gap:15px;color:#c7b17e;font-size:8px;font-weight:800;letter-spacing:.12em}
-
+.app-shot{height:190px;padding:18px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;border-bottom:1px solid var(--line)}
 .app-shot .shot-top{display:flex;justify-content:space-between;align-items:center;color:#c9d6cf;font-size:10px;letter-spacing:.13em;text-transform:uppercase}
 .app-shot .shot-title{color:#f1f5f2;font-size:22px;font-weight:700;letter-spacing:-.04em}
 .app-shot .shot-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
@@ -234,47 +91,182 @@ body::before{background:#101214}
 .app-shot .shot-kpis b{display:block;font-size:15px;color:#fff;margin-top:3px}
 .app-shot .shot-bars{height:54px;display:flex;align-items:end;gap:6px;padding:0 10px}
 .app-shot .shot-bars i{display:block;flex:1;border-radius:4px 4px 0 0;background:linear-gradient(180deg,#75d5aa,#247c61);min-height:12px}
+.app-shot.sales{background:radial-gradient(circle at 80% 10%,rgba(72,160,130,.28),transparent 36%),linear-gradient(135deg,#142a27,#101917)}
+.app-shot.environment{background:radial-gradient(circle at 80% 10%,rgba(80,170,220,.25),transparent 36%),linear-gradient(135deg,#102638,#101a25)}
 .app-shot.environment .shot-bars i{background:linear-gradient(180deg,#8bd5ee,#367ca3)}
+.app-shot.doceria{background:radial-gradient(circle at 78% 22%,rgba(255,226,193,.5),transparent 30%),linear-gradient(135deg,#f5dfd0,#f7eee5);border-bottom-color:#ead5c5;color:#4a2e2a}
+.doceria-preview{display:flex;align-items:center;justify-content:space-between;gap:12px;flex:1;padding:8px 4px}
+.doceria-copy{display:flex;flex-direction:column;gap:5px;color:#583a32}
+.doceria-copy small{font-size:8px;letter-spacing:.16em;font-weight:800;color:#9b6b5d}
+.doceria-copy b{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.02;letter-spacing:-.04em}
+.doceria-copy span{font-size:9px;color:#8a6258}
+.doceria-sweets{display:flex;flex-direction:column;gap:2px;transform:rotate(-7deg)}
+.doceria-sweets i{font-style:normal;font-size:29px}
+.doceria-nav{display:flex;gap:12px;color:#815b50;font-size:8px;font-weight:800;letter-spacing:.08em}
+.app-shot.barber{background:radial-gradient(circle at 78% 20%,rgba(180,143,73,.2),transparent 34%),linear-gradient(135deg,#171614,#090909);border-bottom-color:#3e3424}
+.barber-preview{display:grid;grid-template-columns:1fr 1.1fr;gap:12px;align-items:center;flex:1;padding:8px 2px}
+.barber-preview small{font-size:8px;letter-spacing:.12em;color:#bca16c}
+.barber-preview>div:first-child{display:flex;flex-direction:column;gap:5px}
+.barber-preview>div:first-child b{font-size:23px;line-height:1.02;letter-spacing:-.04em;color:#f5f0e5}
+.barber-preview>div:first-child span{font-size:8px;letter-spacing:.1em;color:#9b927e}
+.barber-panel{display:flex;flex-direction:column;gap:5px;padding:9px;background:rgba(255,255,255,.055);border:1px solid rgba(207,177,115,.22);border-radius:8px}
+.barber-panel i{display:flex;justify-content:space-between;padding-top:4px;border-top:1px solid rgba(255,255,255,.1);font-size:9px;font-style:normal;color:#d5c9ae}
+.barber-panel i b{font-size:9px;color:#fff}
+.barber-footer{display:flex;gap:15px;color:#c7b17e;font-size:8px;font-weight:800;letter-spacing:.12em}
 .app-projects .pb{min-height:255px}
 .app-actions{display:flex;gap:9px;margin-top:auto}
-.app-actions .btn{width:auto!important;flex:1;justify-content:center!important;text-align:center;padding:0 12px}
-.app-actions .btn.code{background:transparent!important;color:#d8e1db!important;border:1px solid #46534b}
-.app-projects .pb p{min-height:78px}
-@media(max-width:520px){.app-shot{height:175px}.app-projects .pb{min-height:0}.app-actions{flex-direction:column}.app-actions .btn{width:100%!important}}
+.app-actions .btn{flex:1;justify-content:center!important;text-align:center;padding:0 12px}
+.app-actions .btn.code{background:transparent!important;color:#d8e1db!important;border:1px solid #3a4540}
+#home .card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:none;padding:28px;transition:transform .25s,border-color .25s}
+#home .card:hover{transform:translateY(-4px);border-color:#3f4a43}
+#home .card i{background:#1d2a22;color:#c6e4cf;border-radius:12px;width:44px;height:44px;font-size:15px;font-weight:700;display:grid;place-items:center;font-style:normal;margin-bottom:14px}
+#home .card h3{font-size:19px;letter-spacing:-.04em;margin-bottom:8px}
+#home .card p{color:#949d98;line-height:1.72;font-size:15px;margin:0}
+.g2{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.tl{border-left:2px solid #242b28;padding-left:22px;display:grid;gap:26px}
+.tl h3{font-size:19px;letter-spacing:-.04em;margin:3px 0}
+.tl p{color:#949d98;line-height:1.72;margin:0}
+.tl small{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#c6e4cf;font-weight:700}
+.ch{margin-bottom:20px}
+.ch h3{color:#9aa29e;letter-spacing:.06em;text-transform:uppercase;font-size:11px;font-weight:700;margin-bottom:8px}
+.ch div{display:flex;flex-wrap:wrap;gap:8px}
+.ch span{font-size:13px;padding:7px 13px;border:1px solid #2a3330;border-radius:8px;background:#151a1c;color:#d5ded8}
+.ctc{padding:clamp(30px,5vw,58px)!important;border-radius:22px;background:linear-gradient(180deg,#141819,#101314)}
+.demo{padding:24px 20px 96px;text-align:center;font-size:12px;color:#5f6964}
+#home .demo{border-top:1px solid #1f2523;margin-top:96px;padding-top:32px}
+.wa{position:fixed;right:16px;bottom:16px;z-index:45;background:#d8f3df;color:#0a1810;font-weight:700;min-height:50px;padding:0 18px;border-radius:999px;display:flex;align-items:center;gap:8px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.28);font-size:13px}
+.wa:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(216,243,223,.22)}
 
-/* Barra e navegação dos conceitos */
-#topD{background:#111;color:#fff}.tab{border-radius:999px;font-size:12px;min-height:36px}.tab.on{background:#d8f3df;color:#14251a}
-.demo-ribbon{display:flex;justify-content:space-between;gap:12px;padding:14px 0 0;color:var(--mut);font-size:9px;letter-spacing:.14em;font-weight:800}.demo-ribbon span:first-child{color:var(--c)}
-.pg .hero{padding:38px 0 96px}.pg .hg{padding-top:26px}.pg h1{letter-spacing:-.055em}.pg .lead{line-height:1.7}.pg .art{min-height:320px;aspect-ratio:1.12;box-shadow:0 24px 60px rgba(0,0,0,.12)}
-.pg .proof{box-shadow:0 20px 50px rgba(0,0,0,.08)}.pg .proof b{font-size:clamp(24px,3vw,34px)}
-.pg .sec{padding-top:82px}.pg .card{box-shadow:0 10px 28px rgba(0,0,0,.045)}.pg .card p{line-height:1.7}.pg .dif{box-shadow:0 22px 55px rgba(0,0,0,.12)}
-.pg .fin{padding:78px 0}.pg .fin h2{max-width:780px;margin:0 auto 14px}.pg .fin p{line-height:1.7}.pg .btn{font-size:13px;min-height:48px}.pg .sub{top:72px;padding:10px max(18px,calc((100vw - 1160px)/2));backdrop-filter:blur(16px)}
-.pg .sub b{font-size:13px}.pg .sub a:not(.btn){font-size:12px}.pg .sub .btn{border-radius:999px!important}
-.wa{background:#d8f3df;color:#14251a;box-shadow:0 10px 30px rgba(0,0,0,.24);font-size:13px;min-height:48px}
-/* Odontologia: clínica clara, acolhedora e precisa */
-.t-odo{--bg:#f4faf8;--fg:#173b38;--card:#fff;--mut:#607976;--line:#dcebe7;--c:#147d73;--acc:#e5b85c;--hbg:linear-gradient(135deg,#e6f5f1,#f7fbf9 72%);--hfg:#173b38;--em:#147d73;--hb2:#147d73;--hk:#fff;--bt:#147d73;--bk:#fff;--r:28px;--br:999px;--hf:"DM Sans";--hw:700;--dbg:linear-gradient(135deg,#124c47,#147d73);--fbg:linear-gradient(135deg,#124c47,#147d73);--ab:radial-gradient(circle at 50% 45%,#e7f5f1,#fff 68%)}
-.t-odo .hero{border-radius:0 0 56px 56px}.t-odo .art::before{inset:28px;border-style:solid;border-color:#c6e4dc}.t-odo .big b{color:#147d73}.t-odo .card i{background:#e7f4f0}
-/* Mecânica: linguagem industrial, alto contraste e geometria rígida */
-.t-mec{--bg:#f0f0ed;--fg:#151719;--card:#fff;--mut:#5e6265;--line:#d9dbd8;--c:#c51f27;--acc:#f2c230;--hbg:linear-gradient(120deg,#111416,#22282b);--hfg:#fff;--em:#f2c230;--hb2:#f2c230;--hk:#141719;--bt:#c51f27;--bk:#fff;--r:5px;--br:3px;--hf:"Barlow Condensed";--hw:800;--dbg:#15191b;--fbg:#15191b;--ab:repeating-linear-gradient(135deg,#22282b 0 10px,#191e21 10px 20px)}
-.t-mec .hero{border-bottom:7px solid #f2c230}.t-mec .tag{border-left:3px solid #f2c230;border-radius:0}.t-mec .art::before{inset:16px;border-radius:0;border:1px solid rgba(255,255,255,.15)}.t-mec .chip{border-radius:3px}.t-mec .card{border-top:3px solid #c51f27}.t-mec .btn{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em}
-/* Personal: performance, energia e estética editorial esportiva */
-.t-per{--bg:#101113;--fg:#f5f4f1;--card:#1b1c1e;--mut:#a5a5a1;--line:#343436;--c:#f47732;--acc:#f47732;--hbg:linear-gradient(115deg,#111214 0%,#1c1b1a 58%,#51250f 100%);--hfg:#fff;--em:#ff8a45;--hb2:#ff8a45;--hk:#17110d;--bt:#ff8a45;--bk:#17110d;--r:12px;--br:7px;--hf:"Barlow Condensed";--hw:800;--dbg:#1b1c1e;--fbg:linear-gradient(120deg,#1c1b1a,#57250f);--ab:radial-gradient(circle at 70% 30%,rgba(244,119,50,.22),#1b1c1e 68%)}
-.t-per .hero{clip-path:none;border-bottom:1px solid #3a2a20}.t-per .tag{text-transform:uppercase;letter-spacing:.18em}.t-per .art{transform:skewY(-2deg)}.t-per .big b{font-size:clamp(90px,17vw,140px)}.t-per .card{background:#1b1c1e;border-color:#35302c}.t-per .dif{border-left:4px solid #f47732}
-/* Contabilidade: institucional, confiança e clareza */
-.t-con{--bg:#f5f7fa;--fg:#17243a;--card:#fff;--mut:#68768a;--line:#e1e7ef;--c:#234b83;--acc:#a9dfca;--hbg:linear-gradient(120deg,#10294d,#234b83);--hfg:#fff;--em:#a9dfca;--hb2:#fff;--hk:#10294d;--bt:#234b83;--bk:#fff;--r:12px;--br:7px;--hf:"DM Sans";--hw:600;--dbg:#122d52;--fbg:#122d52;--ab:linear-gradient(145deg,#173b67,#0d2442)}
-.t-con .hero{position:relative}.t-con .hero::after{content:"";position:absolute;right:8%;top:12%;width:240px;height:240px;border:1px solid rgba(255,255,255,.12);border-radius:50%;box-shadow:0 0 0 32px rgba(255,255,255,.035),0 0 0 64px rgba(255,255,255,.025);pointer-events:none}.t-con .art{background:linear-gradient(145deg,#244f83,#10294d)!important}.t-con .card{box-shadow:0 12px 34px rgba(20,40,70,.055)}.t-con .dif{border:1px solid rgba(255,255,255,.12)}
-/* Cafeteria: editorial, artesanal e quente */
-.t-caf{--bg:#f8f1e6;--fg:#352318;--card:#fffaf2;--mut:#796653;--line:#e8d9c5;--c:#87502f;--acc:#d9b77e;--hbg:linear-gradient(135deg,#f2e3cc,#e9d3b4);--hfg:#352318;--em:#96572f;--hb2:#382318;--hk:#f8edda;--bt:#87502f;--bk:#fffaf2;--r:22px;--br:999px;--hf:Fraunces;--hw:600;--dbg:#392417;--fbg:#392417;--ab:radial-gradient(circle at 50% 45%,#e5cda9,#f8ecda 70%)}
-.t-caf .hero{border-bottom:1px solid #ddc6a7}.t-caf .tag{font-family:"DM Sans",sans-serif;letter-spacing:.12em}.t-caf .big b{font-style:italic}.t-caf .art::before{border-style:solid;border-color:#d6bd99}.t-caf .card{box-shadow:0 12px 30px rgba(72,44,20,.06)}.t-caf .fin{background:radial-gradient(circle at 50% 0%,#65432d,#392417 68%)}
-@media(max-width:800px){.top{padding:0 16px;gap:12px}.top .tabs{gap:0}.nl{font-size:12px;padding:8px}.top .own{display:none}.w{padding-left:20px;padding-right:20px}.hh{padding:76px 0 46px}.hh .w{grid-template-columns:1fr;gap:38px}.hero-panel{min-height:290px}.sec{padding-top:76px}.pg .sub{top:58px}.pg .sub b{display:none}.pg .sub .btn{margin-left:4px}.pg .hero{padding-top:28px}.pg .hg{gap:28px}.pg .art{max-width:320px;min-height:280px}.pg .sec{padding-top:64px}}
-@media(max-width:520px){.top{height:60px}.top .br{font-size:13px}.top .tabs{overflow-x:auto}.nl{font-size:11px;padding:7px}.hh h1{font-size:clamp(48px,14vw,68px)}.hh .lead{font-size:16px}.hero-panel{min-height:260px;padding:14px}.panel-grid{padding:26px 10px}.panel-main strong{font-size:38px}.panel-side b{font-size:42px}.panel-bottom{font-size:7px}.sec{padding-top:66px}.g3,.g4{grid-template-columns:1fr}.pc{border-radius:14px}.pv{height:165px}.pb{padding:20px}.pg .proof{grid-template-columns:repeat(2,1fr)}.pg .gar{align-items:flex-start;padding:18px}.pg .fin{padding:58px 0}.pg .fin .row{flex-direction:column}.pg .fin .btn{width:100%}.demo-ribbon{font-size:8px}.demo-ribbon span:last-child{max-width:46%;text-align:right}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+/* ===== TEMAS (vars para preview do portfólio + demos) ===== */
+.t-odo{--c:#147d73;--cd:#124c47;--acc:#e5b85c;--hbg:linear-gradient(180deg,#d8efeb,#f5faf9);--hfg:#0c2a28;--hf:Inter;--hw:800;--r:24px;--br:999px;--bg:#f4faf8;--fg:#173b38;--card:#fff;--mut:#607976;--line:#dcebe7}
+.t-mec{--c:#c51f27;--cd:#0d0f12;--acc:#f2c230;--hbg:linear-gradient(135deg,#111416,#22282b);--hfg:#fff;--hf:"Barlow Condensed";--hw:800;--r:5px;--br:3px;--bg:#f0f0ed;--fg:#151719;--card:#fff;--mut:#5e6265;--line:#d9dbd8}
+.t-per{--c:#f47732;--cd:#111214;--acc:#f47732;--hbg:linear-gradient(115deg,#111214 0%,#1c1b1a 58%,#51250f 100%);--hfg:#fff;--hf:"Barlow Condensed";--hw:800;--r:12px;--br:7px;--bg:#101113;--fg:#f5f4f1;--card:#1b1c1e;--mut:#a5a5a1;--line:#343436}
+.t-con{--c:#234b83;--cd:#10294d;--acc:#a9dfca;--hbg:linear-gradient(120deg,#10294d,#234b83);--hfg:#fff;--hf:Fraunces;--hw:600;--r:12px;--br:7px;--bg:#f5f7fa;--fg:#17243a;--card:#fff;--mut:#68768a;--line:#e1e7ef}
+.t-caf{--c:#87502f;--cd:#392417;--acc:#d9b77e;--hbg:#f1e3cb;--hfg:#2b170d;--hf:Fraunces;--hw:600;--r:20px;--br:999px;--bg:#f8f1e6;--fg:#352318;--card:#fffaf2;--mut:#796653;--line:#e8d9c5}
 
+/* ===== DEMO PAGE ===== */
+.pg{background:var(--bg);color:var(--fg);font-family:"DM Sans",Inter,system-ui,sans-serif;min-height:100vh}
+.pg h1,.pg h2,.pg h3{font-family:var(--hf),Inter,system-ui,sans-serif;font-weight:var(--hw)}
+.d-nav{position:sticky;top:76px;z-index:30;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:16px;padding:12px max(20px,calc((100vw - 1120px)/2))}
+.d-nav b{font-size:15px;letter-spacing:-.02em;white-space:nowrap;font-family:var(--hf);font-weight:var(--hw)}
+.d-links{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
+.d-links a{font-size:13px;color:var(--mut);text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:600;white-space:nowrap}
+.d-links a:hover{color:var(--fg);background:color-mix(in srgb,var(--fg) 6%,transparent)}
+.d-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:var(--br);font:600 14px "DM Sans",sans-serif;text-decoration:none;cursor:pointer;border:0;transition:transform .18s,box-shadow .18s;white-space:nowrap}
+.d-btn:hover{transform:translateY(-2px)}
+.d-btn.primary{background:var(--c);color:#fff}
+.d-btn.ghost{background:transparent;border:1px solid var(--line);color:var(--fg)}
+.d-btn.sm{min-height:38px;padding:0 14px;font-size:13px}
+.d-ribbon{background:var(--cd);color:#fff;padding:8px max(20px,calc((100vw - 1120px)/2));font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;display:flex;justify-content:space-between;gap:12px}
+.d-ribbon span:last-child{opacity:.7}
+.d-hero{padding:64px 0 72px}
+.d-hero-in{max-width:1120px;margin:0 auto;padding:0 24px;display:grid;gap:44px;grid-template-columns:1.05fr .95fr;align-items:center}
+.d-hero.full{padding:0;position:relative}
+.d-hero.full .d-hero-in{grid-template-columns:1fr;padding:0;max-width:none}
+.d-hero.full .d-hero-img{position:absolute;inset:0;aspect-ratio:auto;border-radius:0;z-index:0}
+.d-hero.full .d-hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--cd) 88%,transparent) 0%,color-mix(in srgb,var(--cd) 65%,transparent) 50%,transparent 100%)}
+.d-hero.full .d-hero-copy{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:110px 24px;color:#fff}
+.d-hero.full .d-hero-copy .d-eyebrow{color:rgba(255,255,255,.8)}
+.d-hero.full .d-hero-copy p{color:rgba(255,255,255,.85)}
+.d-hero.full .d-hero-copy h1 em{color:var(--acc)}
+.d-hero.full .d-note{color:rgba(255,255,255,.7)}
+.d-eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);font-weight:700;display:block;margin-bottom:16px}
+.d-hero h1{font-size:clamp(34px,5.5vw,56px);line-height:1.04;letter-spacing:-.04em;margin:0 0 18px}
+.d-hero h1 em{color:var(--c);font-style:normal}
+.d-hero p{font-size:17px;line-height:1.65;color:var(--mut);max-width:540px;margin:0 0 26px}
+.d-cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+.d-note{font-size:13px;color:var(--mut);margin:0;line-height:1.5}
+.d-hero-img{border-radius:var(--r);overflow:hidden;aspect-ratio:5/4;background:var(--card);box-shadow:0 24px 60px rgba(0,0,0,.18)}
+.d-hero-img img{width:100%;height:100%;object-fit:cover;display:block}
+.d-conv{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0}
+.d-conv-in{max-width:1120px;margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.d-conv-in>span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--mut)}
+.d-conv-in ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:24px}
+.d-conv-in li{font-size:14px;font-weight:700;color:var(--fg);opacity:.75}
+.d-sec{padding:72px 0}
+.d-sec.alt{background:color-mix(in srgb,var(--c) 4%,var(--bg))}
+.d-sec-in{max-width:1120px;margin:0 auto;padding:0 24px}
+.d-sec-head{margin-bottom:36px;max-width:620px}
+.d-sec-head h2{font-size:clamp(28px,4vw,42px);letter-spacing:-.05em;line-height:1.08;margin:0 0 12px}
+.d-sec-head p{color:var(--mut);font-size:15px;line-height:1.65;margin:0}
+.d-list{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.d-list li{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.d-list b{display:block;font-size:16px;margin-bottom:3px}
+.d-list span{font-size:13px;color:var(--mut)}
+.d-list em{font-style:normal;font-weight:700;font-size:15px;color:var(--c);white-space:nowrap}
+.d-steps{list-style:none;padding:0;margin:0;display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.d-steps li{display:flex;gap:16px;align-items:flex-start}
+.d-steps li>span{font-family:var(--hf);font-size:32px;font-weight:var(--hw);color:var(--c);line-height:1;flex:none}
+.d-steps b{display:block;font-size:16px;margin-bottom:6px}
+.d-steps p{margin:0;color:var(--mut);font-size:14px;line-height:1.55}
+.d-quote{background:var(--cd);color:#fff;padding:64px 0}
+.d-quote-in{max-width:720px;margin:0 auto;padding:0 24px;text-align:center}
+.d-quote img{width:56px;height:56px;border-radius:50%;object-fit:cover;margin-bottom:20px;border:2px solid rgba(255,255,255,.2)}
+.d-quote blockquote{margin:0 0 18px;font-size:clamp(18px,2.4vw,24px);line-height:1.4;font-weight:500;letter-spacing:-.02em;font-family:var(--hf),serif}
+.d-quote cite{font-style:normal;font-size:13px;opacity:.75}
+.d-quote cite b{font-weight:700;opacity:1}
+.d-loc{display:grid;gap:40px;grid-template-columns:1fr 1fr;align-items:center}
+.d-loc h2{font-size:clamp(24px,3vw,32px);letter-spacing:-.03em;margin:0 0 12px}
+.d-loc p{margin:0 0 10px;font-size:15px;line-height:1.7}
+.d-loc p b{font-weight:700}
+.d-loc .d-btn{margin-top:16px}
+.d-map{aspect-ratio:4/3;border-radius:var(--r);background:color-mix(in srgb,var(--c) 10%,var(--card));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;border:1px dashed var(--line);text-align:center;padding:24px}
+.d-map span{font-size:32px}
+.d-map b{font-size:16px;letter-spacing:-.02em}
+.d-map small{color:var(--mut);font-size:13px}
+.d-fin{background:var(--cd);color:#fff;padding:72px 0;text-align:center}
+.d-fin-in{max-width:520px;margin:0 auto;padding:0 24px}
+.d-fin h2{font-size:clamp(26px,4vw,38px);letter-spacing:-.04em;margin:0 0 12px}
+.d-fin p{opacity:.85;margin:0 0 24px;line-height:1.6;color:#fff}
+.d-fin .d-btn.primary{background:var(--acc);color:#111}
+.d-foot{padding:24px;text-align:center;font-size:11px;color:var(--mut);border-top:1px solid var(--line);line-height:1.6}
+.d-price-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.d-price{padding:26px;border-radius:var(--r);border:1px solid var(--line);background:var(--card)}
+.d-price.hot{border:2px solid var(--c)}
+.d-price h3{margin:0 0 6px;font-size:18px}
+.d-price>p{color:var(--mut);margin:0 0 18px;font-size:14px}
+.d-price .val{font-family:var(--hf);font-size:38px;font-weight:var(--hw);letter-spacing:-.04em;color:var(--c);margin-bottom:4px}
+.d-price .val small{font-size:14px;color:var(--mut);font-weight:500}
+.d-price ul{list-style:none;padding:0;margin:14px 0 20px;display:grid;gap:8px;font-size:14px}
+.d-price li::before{content:"✓ ";color:var(--c);font-weight:700}
+.d-faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.d-faq summary{cursor:pointer;font-weight:700;font-size:16px;list-style:none}
+.d-faq summary::-webkit-details-marker{display:none}
+.d-faq details p{margin:12px 0 0;color:var(--mut);font-size:14px;line-height:1.65}
+.d-casa{display:grid;gap:36px;grid-template-columns:1fr 1fr;align-items:center}
+.d-casa p{color:var(--mut);line-height:1.75;font-size:15px;margin:12px 0 0}
+@media(max-width:800px){
+  .top{height:62px;padding:0 16px;gap:12px}
+  .top .own{display:none}
+  .top .br{font-size:13px}
+  .nl{font-size:11px;padding:7px 10px}
+  .w{padding-left:20px;padding-right:20px}
+  .hh{padding:80px 0 46px}
+  .hh .w{grid-template-columns:1fr;gap:40px}
+  .hh h1{font-size:clamp(46px,13vw,68px)}
+  .hh .lead{font-size:16px}
+  .hero-panel{min-height:280px}
+  .sec{padding-top:78px}
+  .d-nav{top:62px;padding:10px 16px}
+  .d-links{display:none}
+  .d-hero-in{grid-template-columns:1fr;gap:28px;padding:0 20px}
+  .d-hero{padding:36px 0 44px}
+  .d-hero.full .d-hero-copy{padding:90px 20px}
+  .d-sec{padding:56px 0}
+  .d-sec-in{padding:0 20px}
+  .d-loc,.d-casa{grid-template-columns:1fr}
+  .d-quote{padding:56px 0}
+  .g3,.g4{grid-template-columns:1fr}
+  .app-shot{height:175px}
+  .app-projects .pb{min-height:0}
+  .app-actions{flex-direction:column}
+  .app-actions .btn{width:100%!important}
+}
 </style>
 </head>
 <body>
-<a class="sk" href="#app">Pular para o conteúdo</a>
-<div class="top" id="topH"><b class="br">Gabriel Herrera</b><div class="tabs"><a class="nl" href="#" data-t="aplicacoes">Projetos reais</a><a class="nl" href="#" data-t="projetos">Landing pages</a><a class="nl" href="#" data-t="processo">Processo</a><a class="nl" href="#" data-t="formacao">Formação</a><a class="nl" href="#" data-t="competencias">Competências</a><a class="nl" href="#" data-t="contato">Contato</a></div><a class="btn sm own" style="background:#34d399;color:#111" href="https://wa.me/5511954464454?text=Ol%C3%A1%20Gabriel!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20uma%20landing%20page." target="_blank" rel="noopener">Falar comigo</a></div>
+<a class="sk" href="#aplicacoes">Pular para o conteúdo</a>
+<div class="top" id="topH"><b class="br">Gabriel Herrera</b><div class="tabs"><a class="nl" href="#" data-t="aplicacoes">Projetos reais</a><a class="nl" href="#" data-t="projetos">Landing pages</a><a class="nl" href="#" data-t="processo">Processo</a><a class="nl" href="#" data-t="formacao">Formação</a><a class="nl" href="#" data-t="competencias">Competências</a><a class="nl" href="#" data-t="contato">Contato</a></div><a class="btn sm own" href="https://wa.me/5511954464454?text=Ol%C3%A1%20Gabriel!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20uma%20landing%20page." target="_blank" rel="noopener">Falar comigo</a></div>
 <div class="top" id="topD" hidden><button class="tab" data-back>← Portfólio</button><div class="tabs" id="tabs"></div><a class="btn sm own" id="own" target="_blank" rel="noopener">Quero a minha</a></div>
 <div id="home">
 <header class="hh"><div class="w"><div class="rv"><p class="k"><span class="dot"></span>DESENVOLVIMENTO WEB · DESIGN DE INTERFACES</p><h1>Sites pensados para <em>negócios reais.</em></h1><p class="lead">Desenvolvo experiências digitais sob medida: identidade visual, estrutura clara e jornadas que facilitam o contato entre empresas e clientes.</p><div class="row"><a class="btn" href="#" data-t="aplicacoes">Ver projetos</a><a class="btn ghost" href="https://wa.me/5511954464454?text=Ol%C3%A1%20Gabriel!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20uma%20landing%20page." target="_blank" rel="noopener">Falar no WhatsApp</a></div></div><aside class="hero-panel rv"><div class="panel-top"><span></span><span></span><span></span><small>WEB / SELECTED WORK</small></div><div class="panel-grid"><div class="panel-main"><small>PROJETO EM FOCO</small><strong>Experiências<br>que conectam.</strong><span>Estratégia · Interface · Código</span></div><div class="panel-side"><b>09</b><span>projetos<br>em destaque</span><i>GH / 2026</i></div></div><div class="panel-bottom"><span>DESIGN RESPONSIVO</span><span>DESENVOLVIMENTO WEB</span><span>CONVERSÃO</span></div></aside></div></header>
@@ -350,140 +342,196 @@ body::before{background:#101214}
   </div>
   <p class="s2" style="margin-top:22px;margin-bottom:0">Mais projetos e repositórios: <a class="lk" href="https://github.com/gaherrera00?tab=repositories" target="_blank" rel="noopener">github.com/gaherrera00 ↗</a></p>
 </section>
-
-<section class="w sec" id="projetos"><p class="k">02 / LANDING PAGES CONCEITUAIS</p><h2>Uma identidade para cada negócio.</h2><p class="s2">Cinco conceitos demonstrativos para negócios locais. Cada página tem identidade visual própria, alinhada ao seu nicho.</p><div class="g3" id="pj"></div><p class="s2" style="margin-top:20px">Projetos de dados e análise: <a class="lk" href="https://github.com/gaherrera00?tab=repositories" target="_blank" rel="noopener">github.com/gaherrera00</a></p></section>
-
-
+<section class="w sec" id="projetos"><p class="k">02 / LANDING PAGES CONCEITUAIS</p><h2>Uma identidade para cada negócio.</h2><p class="s2">Cinco conceitos demonstrativos para negócios locais. Cada página tem identidade visual própria, alinhada ao seu nicho.</p><div class="g3" id="pj"></div></section>
 <section class="w sec" id="processo"><p class="k">03 / PROCESSO</p><h2>Da estratégia à publicação.</h2><div class="g3" style="margin-top:24px"><div class="card rv"><i>01</i><h3>Conversa e diagnóstico</h3><p>Entendo seu negócio, seu cliente ideal e o que faz o telefone tocar hoje.</p></div><div class="card rv"><i>02</i><h3>Copy e design sob medida</h3><p>Título, ofertas e prova social escritos para o seu nicho, em layout profissional e responsivo.</p></div><div class="card rv"><i>03</i><h3>No ar e funcionando</h3><p>Página pronta para publicar, com WhatsApp, telefone e mapa a um toque.</p></div></div></section>
 <section class="w sec" id="formacao"><div class="g2"><div><p class="k">04 / TRAJETÓRIA</p><h2>Formação</h2><div class="tl"><div><small>Jan/2027 – 2031 · Em andamento</small><h3>Ciência da Computação</h3><p>Instituto Mauá de Tecnologia</p></div><div><small>Jan/2025 – Dez/2026 · Concluído</small><h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3><p>SENAI</p></div><div><small>2024 – 2025 · Concluído</small><h3>Técnico em Desenvolvimento de Sistemas</h3><p>SENAI</p></div></div></div><div><p class="k">EXPERIÊNCIA</p><div class="tl"><div><small>Jan/2026 – Dez/2026</small><h3>Comandante do 2º Pelotão</h3><p>Tiro de Guerra 02-069. Coordenação de cerca de 25 integrantes, com liderança, disciplina e comunicação. Certificado de Destaque do Mês em agosto de 2026.</p></div></div></div></div></section>
 <section class="w sec" id="competencias"><p class="k">05 / STACK</p><h2>Tecnologias e ferramentas.</h2><div id="sk" style="margin-top:24px"></div></section>
 <section class="w sec" id="contato"><div class="card rv ctc"><p class="k">06 / CONTATO</p><h2>Vamos construir algo relevante?</h2><p class="s2">Conte o que você vende e para quem. Respondo com uma proposta de landing page. Também estou aberto a estágio em Tecnologia, Dados e Analytics.</p><div class="row"><a class="btn" href="https://wa.me/5511954464454?text=Ol%C3%A1%20Gabriel!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20uma%20landing%20page." target="_blank" rel="noopener">WhatsApp (11) 95446-4454</a><a class="btn ghost" href="mailto:gabriel.h.demarchi@gmail.com">E-mail</a><a class="btn ghost" href="https://www.linkedin.com/in/gabrielherrerademarchi" target="_blank" rel="noopener">LinkedIn</a><a class="btn ghost" href="https://github.com/gaherrera00" target="_blank" rel="noopener">GitHub</a></div></div></section>
-<p class="demo" style="padding-bottom:96px">© 2026 Gabriel Herrera Demarchi · São Caetano do Sul, SP</p>
+<p class="demo">© 2026 Gabriel Herrera Demarchi · São Caetano do Sul, SP</p>
 </div>
 <div id="app"></div>
-<footer class="demo" id="ft" hidden>Conceitos demonstrativos: marcas, números, preços, avaliações e depoimentos são fictícios. Os contatos das demonstrações direcionam para Gabriel.<br>Referência real: <a href="https://enzocoppini.github.io/segredo-landing-page/" target="_blank" rel="noopener">O Segredo da Felicidade Coffee</a>, landing page de uma cafeteria de São Caetano do Sul.<br>© 2026 Gabriel Herrera · <a href="https://gaherrera00.vercel.app/" target="_blank" rel="noopener">gaherrera00.vercel.app</a> · <a href="tel:+5511954464454">(11) 95446-4454</a> · <a href="mailto:gabriel.h.demarchi@gmail.com">gabriel.h.demarchi@gmail.com</a></footer>
+<footer class="demo" id="ft" hidden>Conceitos demonstrativos: marcas, números, preços e depoimentos são fictícios. Os CTAs direcionam para o WhatsApp de Gabriel.<br>Referência real: <a href="https://enzocoppini.github.io/segredo-landing-page/" target="_blank" rel="noopener">O Segredo da Felicidade Coffee</a> · © 2026 Gabriel Herrera · <a href="mailto:gabriel.h.demarchi@gmail.com">gabriel.h.demarchi@gmail.com</a></footer>
 <a class="wa" id="wa" target="_blank" rel="noopener">💬 WhatsApp</a>
-<dialog id="dlg"><button class="x" type="button" id="dx" aria-label="Fechar">✕</button><h3 id="dt"></h3><p>Deixe seus dados e a sua mensagem será encaminhada ao desenvolvedor.</p><div id="f"><input id="fn" placeholder="Seu nome" autocomplete="name"><input id="ft" placeholder="Seu WhatsApp com DDD" inputmode="tel" autocomplete="tel"><select id="fi"></select><button class="btn" id="fs" type="button">Solicitar orçamento</button></div></dialog>
+
 <script>
 const M=[
-{id:"odo",th:"t-odo",tab:"Odontologia",name:"Odonto Barcelona",e:"🦷",g:187,tag:"Dentista em São Caetano do Sul · Barcelona",
-h1:"Dor de dente não espera. <em>Sua consulta também não deveria.</em>",
-sub:"Atendimento em até 24h, radiografia digital e plano de tratamento por escrito com valor fechado antes de começar. A 4 minutos do Centro de São Caetano do Sul.",
-c0:"Agendar",cta:"Agendar avaliação gratuita",micro:"Esta semana: 7 horários de avaliação restantes. Sem compromisso.",chip:"Atendimento em 24h",modal:1,
-msg:"Olá! Quero agendar uma avaliação gratuita na Odonto Barcelona.",opts:["Avaliação gratuita","Implante","Clareamento","Urgência","Plano família"],
-proof:[["+1.200","pacientes atendidos em São Caetano"],["4,9","nota no Google"],["24h","para o primeiro atendimento"],["12x","sem juros no cartão"]],
-sT:"Tratamentos que resolvem, e explicam o porquê",sS:"Você entende cada etapa antes de autorizar. Nada de surpresa no orçamento.",
-svc:[["🦷","Implante dentário","Volte a mastigar com segurança. Planejamento digital e retornos de acompanhamento incluídos."],["✨","Clareamento","Sorriso mais claro em 2 sessões, com protocolo que protege o esmalte."],["🚨","Urgência odontológica","Dor, dente quebrado ou inchaço: encaixe no mesmo dia, de segunda a sábado."],["👧","Odontopediatria","Consulta lúdica para crianças com medo. Os pais acompanham tudo."]],
-dT:"Por que moradores do bairro nos escolhem",dp:["Valor fechado por escrito antes do tratamento","Radiografia digital, com baixa radiação e resultado na hora","Esterilização em autoclave, com lacre aberto na sua frente","Aceitamos os principais convênios e parcelamos em até 12x"],
-dn:[["15 anos","de experiência da equipe"],["94%","dos pacientes voltam para a revisão"],["4 min","do Centro de São Caetano"]],
-t:[["Mariana Teixeira","Santa Paula","Cheguei com dor num sábado e saí atendida. O orçamento veio por escrito e foi exatamente o que paguei.","Dor resolvida em 1 dia"],["Carlos Eduardo Pinto","Fundação","Fui orçado em duas clínicas. Aqui explicaram tudo com imagens e o preço foi o mais justo.","Implante concluído em 3 meses"],["Renata Souza","Nova Gerti","Meu filho tinha pavor de dentista. Hoje ele pede para voltar.","Zero choro na 2ª consulta"]],
-p:[["Avaliação","Grátis","","Diagnóstico completo para você decidir sem pressão.",["Consulta com dentista","Radiografia panorâmica","Plano por escrito"],0],["Família Sorriso","R$ 199","/mês","Até 4 pessoas, com revisões e urgências incluídas.",["Limpeza semestral","Urgência sem taxa","10% off em tratamentos"],1],["Empresas","Sob medida","","Para equipes de São Caetano do Sul.",["Atendimento prioritário","Faturamento mensal","Atestados digitais"],0]],
-gT:"Não gostou do plano? Você não paga nada",gp:"A avaliação é gratuita e sem obrigação. Se o tratamento não ficar como combinado no plano escrito, refazemos sem custo de mão de obra.",
-fT:"Seu sorriso não precisa esperar a próxima folga",fp:"Fale agora no WhatsApp. Respondemos em até 15 minutos em horário comercial.",ad:"Av. Goiás, Barcelona · São Caetano do Sul, SP · Seg a Sáb, 8h às 19h",
-seo:"dentista em São Caetano do Sul · implante dentário Barcelona · dentista Santa Paula · urgência odontológica Centro · clareamento Fundação"},
-{id:"mec",th:"t-mec",tab:"Mecânica",name:"Auto Center Cerâmica",e:"🔧",g:312,tag:"Oficina mecânica · Cerâmica, São Caetano do Sul",
-h1:"Cansado de oficina que troca peça <em>sem explicar o motivo?</em>",
-sub:"Diagnóstico com scanner em 30 minutos, orçamento aprovado por WhatsApp com foto da peça e garantia por escrito. Você só paga o que autorizou.",
-c0:"Orçamento",cta:"Pedir orçamento no WhatsApp",micro:"Apenas 5 encaixes de diagnóstico por dia. Sem taxa de orçamento.",chip:"Garantia de 90 dias",modal:0,
-msg:"Olá! Quero um diagnóstico/orçamento no Auto Center Cerâmica.",
-proof:[["+3.400","carros atendidos em São Caetano"],["4,9","nota no Google"],["30 min","para o diagnóstico"],["90 dias","de garantia por escrito"]],
-sT:"Os serviços que mais salvam o seu bolso",sS:"Foco no que mais dá problema no trânsito do Grande ABC: freio, suspensão, injeção e revisão.",
-svc:[["🛑","Freios e suspensão","Barulho, trepidação ou pedal baixo? Trocamos só o que está gasto e mostramos a peça antiga."],["⚙️","Injeção eletrônica","Luz do painel acesa? Scanner multimarcas lê a falha real, sem chute."],["🛢️","Revisão preventiva","Óleo, filtros e 40 itens checados, com checklist enviado no WhatsApp."],["❄️","Ar-condicionado","Higienização e recarga para o calor do ABC não atrapalhar sua viagem."]],
-dT:"Transparência que você pode conferir",dp:["Foto e vídeo de cada peça trocada, no WhatsApp","Peça antiga devolvida a você","Preço fechado: se surgir algo novo, só com sua autorização","Leva e traz sem custo no Centro, Santa Paula e Cerâmica"],
-dn:[["92%","dos serviços entregues no mesmo dia"],["0","cobranças sem autorização"],["11 anos","de oficina no ABC"]],
-t:[["Ricardo Almeida","Cerâmica","Finalmente uma oficina que mostra o defeito antes de trocar. Paguei exatamente o que foi orçado.","Economizou R$ 640"],["Fernanda Lima","Santa Paula","Levei de manhã, a suspensão ficou pronta à tarde e recebi as fotos pelo WhatsApp.","Pronto no mesmo dia"],["Paulo Henrique","Centro","A luz da injeção acendeu e duas oficinas deram palpite. Aqui o scanner achou um sensor de R$ 180.","Evitou troca de R$ 1.900"]],
-p:[["Diagnóstico","Grátis","","Scanner e inspeção visual com laudo.",["Resultado em 30 min","Sem compromisso","Orçamento por escrito"],0],["Revisão Completa","R$ 489","","A mais pedida antes de viajar ou renovar o seguro.",["40 itens de inspeção","Freios e suspensão","Scanner incluso"],1],["Revisão Essencial","R$ 289","","Óleo, filtros e checagem de 25 itens.",["Óleo sintético","Filtros de óleo e ar","Checklist no WhatsApp"],0]],
-gT:"90 dias de garantia por escrito, ou refazemos",gp:"Se o problema voltar dentro do prazo, corrigimos sem cobrar mão de obra. Está no papel, assinado, antes de você pagar.",
-fT:"Seu carro merece um diagnóstico honesto",fp:"Mande uma foto do painel ou descreva o barulho. Respondemos em minutos.",ad:"Cerâmica · São Caetano do Sul, SP · Seg a Sex 8h às 18h · Sáb 8h às 13h",
-seo:"oficina mecânica em São Caetano do Sul · mecânico Cerâmica · revisão de carro Santa Paula · freios e suspensão SCS · injeção eletrônica"},
-{id:"per",th:"t-per",tab:"Personal",name:"Studio Santa Paula",e:"🏋️",g:96,tag:"Personal trainer · Santa Paula, São Caetano do Sul",
-h1:"Já pagou academia e <em>não viu resultado?</em>",
-sub:"Treino individual, ajustado à sua rotina e ao seu corpo, com acompanhamento semanal. Menos tempo, mais resultado, sem academia lotada.",
-c0:"Aula grátis",cta:"Reservar aula experimental grátis",micro:"Só 6 vagas novas por mês. Escolha seu horário pelo WhatsApp.",chip:"Aula experimental grátis",modal:0,
-msg:"Olá! Quero reservar uma aula experimental no Studio Santa Paula.",
-proof:[["+200","alunos treinados em São Caetano"],["4,9","nota no Google"],["−6 kg","em 90 dias, alunos que buscavam emagrecer"],["5h–22h","horários flexíveis"]],
-sT:"Um método, três pilares",sS:"Treino, alimentação e acompanhamento no mesmo lugar, para você não depender de sorte.",
-svc:[["💪","Treino individual","Montado para o seu objetivo e rotina, com carga ajustada toda semana."],["🥗","Orientação alimentar","Plano simples que cabe no mercado e na rotina, revisado todo mês."],["📱","Acompanhamento online","Vídeo de cada exercício e suporte no WhatsApp entre as aulas."],["🧘","Postura e dor lombar","Para quem passa o dia sentado: mobilidade e prevenção."]],
-dT:"Por que funciona onde a academia falhou",dp:["Avaliação física completa na primeira aula","Ajuste de treino toda semana, não a cada 3 meses","No máximo 2 alunos por horário","Estacionamento fácil na porta, em Santa Paula"],
-dn:[["92%","dos alunos renovam após 3 meses"],["2","alunos por horário, no máximo"],["1x/semana","de ajuste no seu treino"]],
-t:[["Juliana Marques","Santa Paula","Passo o dia sentada e vivia com dor nas costas. Em 2 meses mudei postura e disposição.","Dor lombar controlada em 8 semanas"],["Rodrigo Faria","Barcelona","Tentei três academias. Aqui sou chamado pelo nome e alguém cobra meu treino.","−9 kg em 4 meses"],["Camila Duarte","Fundação","Treino 45 minutos antes do trabalho e funciona. Nunca consegui manter rotina assim.","Treina 3x por semana há 1 ano"]],
-p:[["Online","R$ 197","/mês","Planilha, vídeos e suporte.",["Treino personalizado","Ajuste semanal","Suporte no WhatsApp"],0],["Presencial","R$ 497","/mês","2 aulas por semana no studio.",["Avaliação mensal","Orientação alimentar","Ajuste semanal"],1],["VIP","R$ 897","/mês","3 aulas, online e orientação alimentar.",["Prioridade de horário","Reavaliação quinzenal","Suporte estendido"],0]],
-gT:"30 dias de risco zero",gp:"Treine por 30 dias. Se sentir que não é para você, devolvemos 100% da primeira mensalidade.",
-fT:"Sua melhor versão começa em uma aula grátis",fp:"Escolha seu horário agora. Sem compromisso e sem taxa de matrícula.",ad:"Santa Paula · São Caetano do Sul, SP · Seg a Sáb, 5h às 22h",
-seo:"personal trainer em São Caetano do Sul · treino funcional Santa Paula · emagrecer SCS · personal Barcelona · studio de treino ABC"},
-{id:"con",th:"t-con",tab:"Contabilidade",name:"Prado & Nogueira Contábil",e:"📊",g:141,tag:"Contabilidade para MEI e pequenas empresas · Centro, São Caetano do Sul",
-h1:"Pare de pagar imposto a mais <em>e de temer a Receita.</em>",
-sub:"Contabilidade clara para MEI, autônomos e pequenas empresas de São Caetano do Sul. Abertura de CNPJ, impostos no prazo e um contador que responde no WhatsApp.",
-c0:"Orçamento",cta:"Quero meu diagnóstico tributário grátis",micro:"Resposta em até 2 horas úteis. Troca de contador sem multa.",chip:"Troca de contador sem burocracia",modal:1,
-msg:"Olá! Quero um diagnóstico tributário na Prado & Nogueira Contábil.",opts:["Abrir CNPJ ou MEI","Trocar de contador","Diagnóstico tributário","Folha de pagamento"],
-proof:[["+260","empresas atendidas em São Caetano"],["4,9","nota no Google"],["100%","das obrigações entregues no prazo"],["2h","tempo médio de resposta"]],
-sT:"Tudo que seu negócio precisa, sem planilha na sua mão",sS:"Você cuida do cliente. A gente cuida de guias, prazos e Receita.",
-svc:[["🧾","Abertura de CNPJ","MEI, ME ou EPP com alvará e inscrições, pronto em até 5 dias úteis."],["📅","Contabilidade mensal","Impostos calculados e guias enviadas antes do vencimento."],["👥","Folha de pagamento","Admissão, férias e rescisão sem dor de cabeça."],["💡","Planejamento tributário","Analisamos se Simples, MEI ou Lucro Presumido pesa menos no seu bolso."]],
-dT:"Um contador que você realmente consegue falar",dp:["Painel online com guias e relatórios 24h","Atendimento presencial no Centro ou 100% online","Migração de contador sem custo","Relatório mensal em linguagem simples"],
-dn:[["até 27%","de economia em casos de enquadramento errado"],["5 dias","para abrir sua empresa"],["24h","de acesso ao painel de documentos"]],
-t:[["Aline Costa","Centro","Eu era MEI pagando como se fosse ME. Revisaram e organizaram tudo.","Economizou R$ 4.200 por ano"],["Marcos Vinícius","Barcelona","Troquei de contador sem dor de cabeça. Em uma semana estava tudo migrado.","Migração em 7 dias"],["Patrícia Oliveira","Osvaldo Cruz","Pela primeira vez entendo meu imposto. Mandam um resumo do mês no WhatsApp.","Impostos em dia há 18 meses"]],
-p:[["MEI","R$ 99","/mês","Para quem fatura dentro do limite do MEI.",["Declaração anual (DASN)","Emissão de nota","Suporte no WhatsApp"],0],["Pequena Empresa","R$ 297","/mês","Contabilidade completa no Simples Nacional.",["Impostos e guias","Relatório mensal","Planejamento tributário"],1],["Com Equipe","Sob medida","","Folha de pagamento e departamento pessoal.",["Folha e encargos","eSocial","Atendimento prioritário"],0]],
-gT:"Se não gostar, cancele sem multa em 60 dias",gp:"O diagnóstico tributário é gratuito. Se a troca de contador não for o que você esperava nos primeiros 60 dias, você cancela sem multa.",
-fT:"Em 10 minutos você descobre quanto pode economizar",fp:"Envie seus dados e receba um diagnóstico sem custo e sem compromisso.",ad:"Centro · São Caetano do Sul, SP · Seg a Sex, 9h às 18h · Atendimento online",
-seo:"contador em São Caetano do Sul · abrir MEI São Caetano · contabilidade para pequenas empresas Centro · troca de contador SCS"},
+{id:"odo",th:"t-odo",tab:"Odontologia",name:"Odonto Barcelona",e:"🦷",g:187,n:"4,9",tag:"Dentista em São Caetano do Sul · Barcelona",
+h1:"Consulta sem pressa, orçamento <em>que você entende</em>.",
+msg:"Quero agendar uma consulta na Odonto Barcelona.",
+body:waLink=>`
+<nav class="d-nav"><b>Odonto Barcelona</b><div class="d-links"><a href="#" data-t="odo-trat">Tratamentos</a><a href="#" data-t="odo-cons">Primeira consulta</a><a href="#" data-t="odo-onde">Onde fica</a></div><a class="d-btn primary sm" href="${waLink}" target="_blank" rel="noopener">Agendar</a></nav>
+<div class="d-ribbon"><span>Conceito demonstrativo</span><span>Odonto Barcelona · 2026</span></div>
+<section class="d-hero"><div class="d-hero-in">
+<div><span class="d-eyebrow">Clínica odontológica · Barcelona, São Caetano do Sul</span><h1>Consulta sem pressa, orçamento <em>que você entende</em>.</h1><p>Clínica de bairro, aberta desde 2014. Explicamos cada etapa antes de começar e você só autoriza o que faz sentido.</p><div class="d-cta-row"><a class="d-btn primary" href="${waLink}" target="_blank" rel="noopener">Agendar pelo WhatsApp</a><a class="d-btn ghost" href="tel:+551142291873">(11) 4229-1873</a></div><p class="d-note">Av. Goiás, 412 — a 4 min do Centro · Seg a Sex 8h30–19h · Sáb 9h–13h</p></div>
+<div class="d-hero-img"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=900&q=70" alt="Consultório odontológico"></div>
+</div></section>
+<section class="d-conv"><div class="d-conv-in"><span>Atendemos por convênio</span><ul><li>Amil Dental</li><li>OdontoPrev</li><li>Bradesco Dental</li><li>Porto Seguro</li><li>SulAmérica</li></ul></div></section>
+<section class="d-sec" id="odo-trat"><div class="d-sec-in"><header class="d-sec-head"><span class="d-eyebrow">Tratamentos</span><h2>O que fazemos, e quanto custa.</h2><p>Valores de referência. O orçamento final sai na avaliação, por escrito.</p></header>
+<ul class="d-list">
+<li><div><b>Limpeza + raspagem</b><span>Sessão de 40 min, com flúor</span></div><em>R$ 180</em></li>
+<li><div><b>Restauração em resina</b><span>Uma face, cor no tom do dente</span></div><em>a partir de R$ 220</em></li>
+<li><div><b>Clareamento em consultório</b><span>2 sessões + caseiro para manter</span></div><em>R$ 890</em></li>
+<li><div><b>Implante unitário</b><span>Implante + coroa de zircônia, garantia de 5 anos</span></div><em>a partir de R$ 2.480</em></li>
+<li><div><b>Urgência (dor ou dente quebrado)</b><span>Encaixe no mesmo dia, seg a sáb</span></div><em>R$ 120</em></li>
+</ul></div></section>
+<section class="d-sec alt" id="odo-cons"><div class="d-sec-in"><header class="d-sec-head"><span class="d-eyebrow">Primeira consulta</span><h2>Em 40 minutos a gente já sabe o que fazer.</h2></header>
+<ol class="d-steps">
+<li><span>01</span><div><b>Conversa</b><p>O que te trouxe, o que você sente, quando sente.</p></div></li>
+<li><span>02</span><div><b>Exame e raio-X</b><p>Panorâmico digital na hora, sem retorno.</p></div></li>
+<li><span>03</span><div><b>Plano por escrito</b><p>Etapas, valores e prazo. Você leva uma cópia.</p></div></li>
+</ol></div></section>
+<section class="d-quote"><div class="d-quote-in"><img src="https://i.pravatar.cc/120?img=47" alt=""><blockquote>“Cheguei com dor num sábado e saí atendida. O orçamento veio por escrito e foi exatamente o que paguei no fim.”</blockquote><cite><b>Mariana Teixeira</b> · Santa Paula · paciente desde 2022</cite></div></section>
+<section class="d-sec" id="odo-onde"><div class="d-sec-in d-loc"><div><span class="d-eyebrow">Onde fica</span><h2>Odonto Barcelona</h2><p>Av. Goiás, 412 — Barcelona<br>São Caetano do Sul, SP</p><p><b>Seg a Sex</b> 8h30–19h<br><b>Sábado</b> 9h–13h</p><p class="d-note">Estacionamento no prédio. Entrada pela lateral.</p><a class="d-btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Av.+Goi%C3%A1s+412+Barcelona+S%C3%A3o+Caetano+do+Sul">Como chegar →</a></div><div class="d-map"><span>📍</span><b>Av. Goiás, 412</b><small>Barcelona · São Caetano do Sul</small></div></div></section>
+<section class="d-fin"><div class="d-fin-in"><h2>Agendar pelo WhatsApp</h2><p>Respondemos em até 15 minutos em horário comercial.</p><a class="d-btn primary" href="${waLink}" target="_blank" rel="noopener">Chamar no WhatsApp</a></div></section>
+<footer class="d-foot">Odonto Barcelona · Av. Goiás, 412 · (11) 4229-1873 · demo fictício, criado por Gabriel Herrera</footer>`},
+
+{id:"mec",th:"t-mec",tab:"Mecânica",name:"Auto Center Cerâmica",e:"🔧",g:312,n:"4,9",tag:"Oficina mecânica · Cerâmica, São Caetano do Sul",
+h1:"Diagnóstico em 30 minutos, <em>orçamento sem enrolação</em>.",
+msg:"Quero um orçamento no Auto Center Cerâmica.",
+body:waLink=>`
+<nav class="d-nav"><b>Auto Center Cerâmica</b><div class="d-links"><a href="#" data-t="mec-serv">Serviços</a><a href="#" data-t="mec-como">Como funciona</a><a href="#" data-t="mec-onde">Onde fica</a></div><a class="d-btn primary sm" href="${waLink}" target="_blank" rel="noopener">Orçamento</a></nav>
+<div class="d-ribbon"><span>Conceito demonstrativo</span><span>Auto Center Cerâmica · 2026</span></div>
+<section class="d-hero full"><div class="d-hero-in">
+<div class="d-hero-img"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1400&q=70" alt="Oficina"></div>
+<div class="d-hero-copy"><span class="d-eyebrow">Oficina mecânica · Cerâmica, São Caetano do Sul</span><h1>Diagnóstico em 30 minutos. <em>Orçamento sem enrolação.</em></h1><p>Scanner multimarcas, peça trocada devolvida para você e garantia de 90 dias por escrito. A gente explica antes de cobrar.</p><div class="d-cta-row"><a class="d-btn primary" href="${waLink}" target="_blank" rel="noopener">Pedir orçamento</a><a class="d-btn ghost" href="tel:+551142291902" style="color:#fff;border-color:rgba(255,255,255,.35)">(11) 4229-1902</a></div><p class="d-note">Cerâmica · Seg a Sex 8h–18h · Sáb 8h–13h</p></div>
+</div></section>
+<section class="d-sec" id="mec-serv"><div class="d-sec-in"><header class="d-sec-head"><span class="d-eyebrow">Serviços</span><h2>O que mais aparece por aqui.</h2><p>Preço fechado antes de começar. Se aparecer algo novo, só com sua autorização.</p></header>
+<ul class="d-list">
+<li><div><b>Troca de óleo + filtros</b><span>Óleo sintético, filtro de óleo e de ar · 40 min</span></div><em>a partir de R$ 189</em></li>
+<li><div><b>Revisão de freios</b><span>Pastilhas, discos e fluido · 1h</span></div><em>a partir de R$ 240</em></li>
+<li><div><b>Diagnóstico com scanner</b><span>Leitura de falha, sem taxa</span></div><em>grátis</em></li>
+<li><div><b>Ar-condicionado</b><span>Higienização e recarga de gás</span></div><em>a partir de R$ 260</em></li>
+<li><div><b>Revisão completa (40 itens)</b><span>Antes de viajar ou renovar seguro</span></div><em>R$ 489</em></li>
+</ul></div></section>
+<section class="d-sec alt" id="mec-como"><div class="d-sec-in"><header class="d-sec-head"><span class="d-eyebrow">Como funciona</span><h2>Do WhatsApp à entrega.</h2></header>
+<ol class="d-steps">
+<li><span>01</span><div><b>Você manda mensagem</b><p>Foto do painel ou só o barulho que está fazendo.</p></div></li>
+<li><span>02</span><div><b>Diagnóstico</b><p>Scanner e inspeção. Enviamos o laudo com foto da peça.</p></div></li>
+<li><span>03</span><div><b>Você autoriza</b><p>Se topar o orçamento, agendamos. Se não, nada cobrado.</p></div></li>
+</ol></div></section>
+<section class="d-quote"><div class="d-quote-in"><img src="https://i.pravatar.cc/120?img=33" alt=""><blockquote>“A luz da injeção acendeu e duas oficinas deram palpite. Aqui o scanner achou um sensor de R$ 180. Economizei quase dois mil.”</blockquote><cite><b>Paulo Henrique</b> · Centro, São Caetano · cliente desde 2020</cite></div></section>
+<section class="d-sec" id="mec-onde"><div class="d-sec-in d-loc"><div><span class="d-eyebrow">Onde fica</span><h2>Auto Center Cerâmica</h2><p>Rua São Paulo, 245 — Cerâmica<br>São Caetano do Sul, SP</p><p><b>Seg a Sex</b> 8h–18h<br><b>Sábado</b> 8h–13h</p><p class="d-note">Leva e traz no Centro, Santa Paula e Cerâmica, sem custo.</p><a class="d-btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rua+S%C3%A3o+Paulo+245+Cer%C3%A2mica+S%C3%A3o+Caetano+do+Sul">Como chegar →</a></div><div class="d-map"><span>📍</span><b>Rua São Paulo, 245</b><small>Cerâmica · São Caetano do Sul</small></div></div></section>
+<section class="d-fin"><div class="d-fin-in"><h2>Manda o que está acontecendo.</h2><p>Foto do painel, barulho ou só o modelo do carro. A gente responde em minutos.</p><a class="d-btn primary" href="${waLink}" target="_blank" rel="noopener">Pedir orçamento</a></div></section>
+<footer class="d-foot">Auto Center Cerâmica · Rua São Paulo, 245 · (11) 4229-1902 · demo fictício, criado por Gabriel Herrera</footer>`},
+
+{id:"per",th:"t-per",tab:"Personal",name:"Studio Santa Paula",e:"🏋️",g:96,n:"4,9",tag:"Personal trainer · Santa Paula, São Caetano do Sul",
+h1:"Treino que caiba na sua semana, <em>não o contrário</em>.",
+msg:"Quero reservar uma aula experimental no Studio Santa Paula.",
+body:waLink=>`
+<nav class="d-nav"><b>Studio Santa Paula</b><div class="d-links"><a href="#" data-t="per-mod">Modalidades</a><a href="#" data-t="per-plan">Planos</a><a href="#" data-t="per-onde">Onde</a></div><a class="d-btn primary sm" href="${waLink}" target="_blank" rel="noopener">Aula grátis</a></nav>
+<div class="d-ribbon"><span>Conceito demonstrativo</span><span>Studio Santa Paula · 2026</span></div>
+<section class="d-hero full"><div class="d-hero-in">
+<div class="d-hero-img"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1400&q=70" alt="Studio de treino"></div>
+<div class="d-hero-copy"><span class="d-eyebrow">Personal trainer · Santa Paula, São Caetano do Sul</span><h1>Treino que caiba na sua semana, <em>não o contrário</em>.</h1><p>Atendimento individual, no máximo dois alunos por horário. Ajuste semanal de carga e suporte no WhatsApp entre as aulas.</p><div class="d-cta-row"><a class="d-btn primary" href="${waLink}" target="_blank" rel="noopener">Reservar aula grátis</a><a class="d-btn ghost" href="tel:+5511991220045" style="color:#fff;border-color:rgba(255,255,255,.35)">(11) 99122-0045</a></div><p class="d-note">Santa Paula · Seg a Sáb 5h–22h · 6 vagas novas por mês</p></div>
+</div></section>
+<section class="d-sec" id="per-mod"><div class="d-sec-in"><header class="d-sec-head"><span class="d-eyebrow">Modalidades</span><h2>O que dá para treinar aqui.</h2></header>
+<ul class="d-list">
+<li><div><b>Treino funcional</b><span>Circuito de 45 min, foco em condicionamento</span></div><em>2x por semana</em></li>
+<li><div><b>Musculação orientada</b><span>Ficha individual, carga ajustada toda semana</span></div><em>2x a 3x</em></li>
+<li><div><b>Corrida e preparo físico</b><span>Planilha para 5 km, 10 km ou primeira prova</span></div><em>à distância</em></li>
+<li><div><b>Mobilidade e dor lombar</b><span>Para quem passa o dia sentado</span></div><em>1x por semana</em></li>
+</ul></div></section>
+<section class="d-sec alt" id="per-plan"><div class="d-sec-in"><header class="d-sec-head"><span class="d-eyebrow">Planos</span><h2>Dois formatos. Sem fidelidade.</h2><p>Cancelou, cancela. Não tem multa, não tem letra miúda.</p></header>
+<div class="d-price-grid">
+<article class="d-price"><h3>Mensal</h3><p>Para experimentar sem compromisso.</p><div class="val">R$ 497<small>/mês</small></div><p style="font-size:13px;color:var(--mut);margin:8px 0 0">2 aulas por semana, no studio</p><ul><li>Avaliação física na 1ª aula</li><li>Ajuste semanal de treino</li><li>Suporte no WhatsApp</li></ul><a class="d-btn primary" href="${waLink}" target="_blank" rel="noopener" style="width:100%">Quero começar</a></article>
+<article class="d-price hot"><h3>Trimestral</h3><p>Para quem quer resultado de verdade.</p><div class="val">R$ 1.290<small>/trimestre</small></div><p style="font-size:13px;color:var(--mut);margin:8px 0 0">Equivale a R$ 430 por mês</p><ul><li>3 aulas por semana</li><li>Orientação alimentar mensal</li><li>Reavaliação a cada 30 dias</li></ul><a class="d-btn primary" href="${waLink}" target="_blank" rel="noopener" style="width:100%">Quero o trimestral</a></article>
+</div></div></section>
+<section class="d-quote"><div class="d-quote-in"><img src="https://i.pravatar.cc/120?img=44" alt=""><blockquote>“Tentei três academias antes. Aqui sou chamado pelo nome e alguém cobra meu treino. Perdi 9 kg em quatro meses.”</blockquote><cite><b>Rodrigo Faria</b> · Barcelona, São Caetano · aluno há 1 ano</cite></div></section>
+<section class="d-sec" id="per-onde"><div class="d-sec-in d-loc"><div><span class="d-eyebrow">Onde fica</span><h2>Studio Santa Paula</h2><p>Rua Santa Paula, 87 — Santa Paula<br>São Caetano do Sul, SP</p><p><b>Seg a Sáb</b> 5h–22h</p><p class="d-note">Estacionamento na porta. Vaga para carro e moto.</p><a class="d-btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rua+Santa+Paula+87+S%C3%A3o+Caetano+do+Sul">Como chegar →</a></div><div class="d-map"><span>📍</span><b>Rua Santa Paula, 87</b><small>Santa Paula · São Caetano do Sul</small></div></div></section>
+<section class="d-fin"><div class="d-fin-in"><h2>Aula grátis, sem matrícula.</h2><p>Escolhe o horário, aparece e treina uma vez. Se gostar, a gente conversa.</p><a class="d-btn primary" href="${waLink}" target="_blank" rel="noopener">Reservar horário</a></div></section>
+<footer class="d-foot">Studio Santa Paula · Rua Santa Paula, 87 · (11) 99122-0045 · demo fictício, criado por Gabriel Herrera</footer>`},
+
+{id:"con",th:"t-con",tab:"Contabilidade",name:"Prado & Nogueira Contábil",e:"📊",g:141,n:"4,9",tag:"Contabilidade · Centro, São Caetano do Sul",
+h1:"Seu contador responde <em>no WhatsApp</em>.",
+msg:"Quero um diagnóstico gratuito na Prado & Nogueira.",
+body:waLink=>`
+<nav class="d-nav"><b>Prado & Nogueira</b><div class="d-links"><a href="#" data-t="con-quem">Para quem</a><a href="#" data-t="con-faq">Dúvidas</a><a href="#" data-t="con-onde">Onde</a></div><a class="d-btn primary sm" href="${waLink}" target="_blank" rel="noopener">Diagnóstico</a></nav>
+<div class="d-ribbon"><span>Conceito demonstrativo</span><span>Prado & Nogueira · 2026</span></div>
+<section class="d-hero"><div class="d-hero-in">
+<div><span class="d-eyebrow">Contabilidade · Centro, São Caetano do Sul</span><h1>Seu contador responde <em>no WhatsApp</em>.</h1><p>Escritório enxuto, atendimento direto com quem cuida dos seus números. MEI, autônomo e pequena empresa — sem jargão e sem planilha na sua mão.</p><div class="d-cta-row"><a class="d-btn primary" href="${waLink}" target="_blank" rel="noopener">Diagnóstico gratuito</a><a class="d-btn ghost" href="tel:+551142292108">(11) 4229-2108</a></div><p class="d-note">Centro · Seg a Sex 9h–18h · atendimento 100% online também</p></div>
+<div class="d-hero-img"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=70" alt="Escritório"></div>
+</div></section>
+<section class="d-sec" id="con-quem"><div class="d-sec-in"><header class="d-sec-head"><span class="d-eyebrow">Para quem trabalhamos</span><h2>Três perfis, três formas de cuidar.</h2></header>
+<ol class="d-steps">
+<li><span>01</span><div><b>MEI</b><p>Declaração anual, emissão de nota e guia em dia. A partir de R$ 99/mês.</p></div></li>
+<li><span>02</span><div><b>Autônomo</b><p>Enquadramento certo, carnê e planejamento para não pagar a mais.</p></div></li>
+<li><span>03</span><div><b>Pequena empresa</b><p>Simples Nacional completo, folha, eSocial e relatório mensal em linguagem simples.</p></div></li>
+</ol></div></section>
+<section class="d-sec alt" id="con-faq"><div class="d-sec-in"><header class="d-sec-head"><span class="d-eyebrow">Dúvidas</span><h2>Perguntas que chegam todo mês.</h2></header>
+<div class="d-faq">
+<details><summary>Preciso trocar de contador? Dá trabalho?</summary><p>Não. A gente entra em contato com o seu contador atual, pede a documentação e faz a migração em até 7 dias úteis. Você não fala com ninguém.</p></details>
+<details><summary>Meu MEI está no limite. Preciso virar ME?</summary><p>Depende do seu faturamento e atividade. Analisamos caso a caso no diagnóstico gratuito e mostramos quanto você economiza em cada cenário.</p></details>
+<details><summary>Vocês atendem fora de São Caetano?</summary><p>Sim, 100% online para todo o Brasil. Presencial só para quem é do Grande ABC.</p></details>
+<details><summary>Qual o prazo para abrir uma empresa?</summary><p>MEI: 1 a 3 dias. ME/EPP: até 10 dias úteis, dependendo do alvará da prefeitura.</p></details>
+</div></div></section>
+<section class="d-quote"><div class="d-quote-in"><img src="https://i.pravatar.cc/120?img=25" alt=""><blockquote>“Eu era MEI pagando como se fosse ME. Revisaram tudo em uma semana e me mostraram onde estava o erro. Economizei R$ 4.200 no ano.”</blockquote><cite><b>Aline Costa</b> · Centro, São Caetano · cliente desde 2024</cite></div></section>
+<section class="d-sec" id="con-onde"><div class="d-sec-in d-loc"><div><span class="d-eyebrow">Onde fica</span><h2>Prado & Nogueira</h2><p>Rua do Comércio, 88 — Centro<br>São Caetano do Sul, SP</p><p><b>Seg a Sex</b> 9h–18h<br>Atendimento online em qualquer horário comercial</p><p class="d-note">Próximo à estação de trem. Atendimento com hora marcada.</p><a class="d-btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rua+do+Com%C3%A9rcio+88+Centro+S%C3%A3o+Caetano+do+Sul">Como chegar →</a></div><div class="d-map"><span>📍</span><b>Rua do Comércio, 88</b><small>Centro · São Caetano do Sul</small></div></div></section>
+<section class="d-fin"><div class="d-fin-in"><h2>10 minutos para saber quanto você pode economizar.</h2><p>Manda o faturamento do último mês e o regime atual. A gente responde com um número.</p><a class="d-btn primary" href="${waLink}" target="_blank" rel="noopener">Pedir diagnóstico gratuito</a></div></section>
+<footer class="d-foot">Prado & Nogueira Contábil · Rua do Comércio, 88 · (11) 4229-2108 · demo fictício, criado por Gabriel Herrera</footer>`},
+
 {id:"caf",th:"t-caf",tab:"Cafeteria",name:"Grão & Mesa Café",e:"☕",g:224,n:"4,8",tag:"Cafeteria e brunch · Centro, São Caetano do Sul",
-h1:"Seu café da manhã merece <em>mais do que pressa.</em>",
-sub:"Cafés especiais, pães de fermentação natural e brunch para dividir. O lugar certo para a reunião de 30 minutos, o encontro de domingo ou um dia de trabalho com wi-fi, no coração de São Caetano do Sul.",
-c0:"Reservar mesa",cta:"Reservar mesa no WhatsApp",micro:"O brunch de fim de semana costuma lotar. Reserve até sexta, 18h.",chip:"Brunch aos fins de semana",modal:0,
-msg:"Olá! Quero reservar uma mesa no Grão & Mesa Café.",
-proof:[["+9.000","cafés servidos por mês"],["4,8","nota no Google"],["2 casas","em São Caetano do Sul"],["100%","pão de fermentação natural"]],
-sT:"Do café coado ao brunch completo",sS:"Tudo feito na hora, com ingredientes que você reconhece no prato.",
-svc:[["☕","Cafés especiais","Grãos de pequenos produtores, preparados no método ideal para cada perfil."],["🥖","Pães artesanais","Fermentação natural de 24h, assados todas as manhãs."],["🍳","Brunch para montar","Ovos, queijos, pães e acompanhamentos do seu jeito, para dividir."],["🍰","Doces da casa","Bolos e tortas feitos na nossa cozinha, com pouco açúcar e muito sabor."]],
-dT:"Um lugar para ficar um pouco mais",dp:["Mesas para conversar ou trabalhar, com wi-fi e tomadas","Opções vegetarianas e sem lactose no cardápio","Reserva para grupos de até 10 pessoas","Pix, cartão e vale-refeição"],
-dn:[["24h","de fermentação em cada pão"],["até 15 dias","entre a torra e a sua xícara"],["2 casas","a poucos minutos do Centro"]],
-t:[["Beatriz Lemos","Centro","Virou meu ponto de reunião com clientes. Café impecável e ninguém me apressa.","Fechou 3 contratos na mesa"],["Thiago Ramos","Santa Maria","O brunch de domingo é o melhor programa da família. Reservei pelo WhatsApp em um minuto.","Reserva confirmada em 1 min"],["Larissa Nunes","Fundação","Fui comprar um pão para o jantar e acabei voltando toda semana.","Cliente toda semana há 1 ano"]],
-p:[["Café + Pão","R$ 24","","Café coado e pão na chapa com manteiga.",["Café coado","Pão artesanal","Refil de café"],0],["Brunch para Dois","R$ 129","","O mais pedido nos fins de semana.",["Pães e queijos","Ovos e acompanhamentos","2 bebidas à escolha"],1],["Mesa Reunião","Sob reserva","","Para grupos e encontros de trabalho.",["Mesa reservada","Cardápio fechado","Atendimento dedicado"],0]],
-gT:"Não amou? A próxima xícara é por nossa conta",gp:"Se algo não estiver como você esperava, refazemos na hora ou trocamos por outro item. Sem constrangimento.",
-fT:"Sua mesa está esperando",fp:"Reserve pelo WhatsApp e chegue sem fila. Respondemos em minutos.",ad:"Centro · São Caetano do Sul, SP · Ter a Sex 9h às 19h · Sáb 9h às 17h · Dom 9h às 13h",
-seo:"cafeteria em São Caetano do Sul · brunch São Caetano · café especial Centro · padaria artesanal SCS · café para trabalhar Santa Maria"}];
+h1:"Um café para sentar, <em>não para correr</em>.",
+msg:"Quero reservar uma mesa no Grão & Mesa Café.",
+body:waLink=>`
+<nav class="d-nav"><b>Grão & Mesa Café</b><div class="d-links"><a href="#" data-t="caf-card">Cardápio</a><a href="#" data-t="caf-casa">A casa</a><a href="#" data-t="caf-onde">Onde</a></div><a class="d-btn primary sm" href="${waLink}" target="_blank" rel="noopener">Reservar mesa</a></nav>
+<div class="d-ribbon"><span>Conceito demonstrativo</span><span>Grão & Mesa Café · 2026</span></div>
+<section class="d-hero full"><div class="d-hero-in">
+<div class="d-hero-img"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1400&q=70" alt="Café especial"></div>
+<div class="d-hero-copy"><span class="d-eyebrow">Cafeteria e brunch · Centro, São Caetano do Sul</span><h1>Um café para sentar, <em>não para correr</em>.</h1><p>Grãos de pequenos produtores, pão de fermentação natural de 24h e cozinha aberta até as 17h. Mesas para trabalhar, conversar ou só ficar.</p><div class="d-cta-row"><a class="d-btn primary" href="${waLink}" target="_blank" rel="noopener">Reservar mesa</a><a class="d-btn ghost" href="tel:+551142293300" style="color:#fff;border-color:rgba(255,255,255,.35)">(11) 4229-3300</a></div><p class="d-note">Centro · Ter a Sex 9h–19h · Sáb 9h–17h · Dom 9h–13h</p></div>
+</div></section>
+<section class="d-sec" id="caf-card"><div class="d-sec-in"><header class="d-sec-head"><span class="d-eyebrow">Cardápio</span><h2>O que sai da cozinha hoje.</h2><p>Troca a cada estação. O café é sempre o mesmo — os grãos vêm de três produtores do Sul de Minas.</p></header>
+<ul class="d-list">
+<li><div><b>Coado do dia</b><span>Grão muda toda semana · 300 ml</span></div><em>R$ 12</em></li>
+<li><div><b>Flat white</b><span>Duplo, leite vaporizado fino</span></div><em>R$ 18</em></li>
+<li><div><b>Pão na chapa</b><span>Fermentação natural, manteiga da casa</span></div><em>R$ 14</em></li>
+<li><div><b>Ovos mexidos com torrada</b><span>3 ovos, cebolinha e pão de fermentação</span></div><em>R$ 32</em></li>
+<li><div><b>Brunch para dois</b><span>Pães, ovos, queijos, frutas e 2 bebidas</span></div><em>R$ 129</em></li>
+</ul></div></section>
+<section class="d-sec alt" id="caf-casa"><div class="d-sec-in d-casa"><div><span class="d-eyebrow">A casa</span><h2>Um café de bairro, feito devagar.</h2><p>Abrimos em 2019, com uma máquina de segunda mão e uma vitrine pequena. Hoje temos duas casas no Centro, o mesmo padeiro e a mesma receita de fermentação de 24 horas. Se você sentar sozinho, alguém vai perguntar se está tudo bem.</p></div>
+<div class="d-hero-img" style="aspect-ratio:4/3"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=70" alt="Preparo de café"></div></div></section>
+<section class="d-quote"><div class="d-quote-in"><img src="https://i.pravatar.cc/120?img=49" alt=""><blockquote>“Virou meu ponto de reunião com clientes. Café impecável e ninguém me apressa para sair.”</blockquote><cite><b>Beatriz Lemos</b> · Centro, São Caetano · cliente desde 2021</cite></div></section>
+<section class="d-sec" id="caf-onde"><div class="d-sec-in d-loc"><div><span class="d-eyebrow">Onde fica</span><h2>Duas casas, o mesmo café.</h2><p><b>Centro</b><br>Rua do Comércio, 52<br>Ter a Sex 9h–19h · Sáb 9h–17h · Dom 9h–13h</p><p><b>Santa Maria</b><br>Av. Santa Maria, 210<br>Seg a Sáb 8h–18h</p><p class="d-note">Wi-fi e tomadas nas duas. Reserva para grupos de até 10 pessoas.</p><a class="d-btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rua+do+Com%C3%A9rcio+52+Centro+S%C3%A3o+Caetano+do+Sul">Como chegar →</a></div><div class="d-map"><span>☕</span><b>Rua do Comércio, 52</b><small>Centro · São Caetano do Sul</small></div></div></section>
+<section class="d-fin"><div class="d-fin-in"><h2>Reserva pelo WhatsApp.</h2><p>Chega sem fila. Se for grupo, avise o número de pessoas.</p><a class="d-btn primary" href="${waLink}" target="_blank" rel="noopener">Reservar mesa</a></div></section>
+<footer class="d-foot">Grão & Mesa Café · Rua do Comércio, 52 · (11) 4229-3300 · demo fictício, criado por Gabriel Herrera</footer>`}
+];
+
 const $=s=>document.querySelector(s),J=(a,f)=>a.map(f).join('');
-const wa=t=>`https://wa.me/5511954464454?text=${encodeURIComponent("Olá, Gabriel! Estava navegando pelo seu portfólio. " + t)}`;
-const cta=(m,p)=>m.modal?`href="#" data-m="${m.id}" data-p="${p||''}"`:`href="${wa(m.msg+(p?` Plano de interesse: ${p}.`:''))}" target="_blank" rel="noopener"`;
-const page=m=>{const i=m.id;return `<main id="${i}" class="pg ${m.th}" hidden>
-<nav class="sub"><b>${m.name}</b>${J([['svc','Serviços'],['dif','Diferenciais'],['dep','Depoimentos'],['pre','Valores'],['gar','Garantia']],x=>`<a href="#" data-t="${i}-${x[0]}">${x[1]}</a>`)}<a class="btn sm" ${cta(m)}>${m.c0}</a></nav>
-<header class="hero"><div class="w"><div class="demo-ribbon"><span>CONCEITO DEMONSTRATIVO</span><span>IDENTIDADE VISUAL EXCLUSIVA · 2026</span></div></div><div class="w hg"><div class="rv"><span class="tag">${m.tag}</span><h1>${m.h1}</h1><p class="lead">${m.sub}</p><div class="row"><a class="btn" ${cta(m)}>${m.cta}</a><a class="btn ghost" href="https://wa.me/5511954464454?text=${encodeURIComponent('Olá, Gabriel! Quero saber mais sobre este conceito de site.')}" target="_blank" rel="noopener">Falar com o desenvolvedor</a></div><p class="micro">⏳ ${m.micro}</p></div><div class="art rv"><div class="big"><b>${m.name.replace(/&/g,'').split(' ').filter(Boolean).slice(0,2).map(w=>w[0]).join('')}</b><small>${m.e}</small></div><span class="chip c1">★ ${m.n||'4,9'} no Google · ${m.g} avaliações</span><span class="chip c2">${m.chip}</span></div></div></header>
-<section class="w proof rv">${J(m.proof,x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`)}</section>
-<section class="w sec sp" id="${i}-svc"><h2>${m.sT}</h2><p class="s2">${m.sS}</p><div class="g4">${J(m.svc,x=>`<article class="card rv"><i>${x[0]}</i><h3>${x[1]}</h3><p>${x[2]}</p></article>`)}</div></section>
-<section class="w sec sp" id="${i}-dif"><div class="dif rv"><div><h2>${m.dT}</h2><ul>${J(m.dp,x=>`<li>${x}</li>`)}</ul></div><div class="nums">${J(m.dn,x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`)}</div></div></section>
-<section class="w sec sp" id="${i}-dep"><h2>Quem já resolveu isso com a gente</h2><p class="s2">Resultados reais de vizinhos de São Caetano do Sul.</p><div class="g3">${J(m.t,x=>`<figure class="card rv"><div class="who"><div class="av">${x[0].split(' ').filter((w,k,a)=>k==0||k==a.length-1).map(w=>w[0]).join('')}</div><div><b>${x[0]}</b><small>${x[1]}, São Caetano do Sul</small></div></div><div class="st">★★★★★</div><blockquote>“${x[2]}”</blockquote><span class="res">↗ ${x[3]}</span></figure>`)}</div></section>
-<section class="w sec sp" id="${i}-pre"><h2>Valores claros, sem letra miúda</h2><p class="s2">Você sabe quanto vai pagar antes de começar.</p><div class="g3">${J(m.p,x=>`<article class="card plan rv${x[5]?' f':''}">${x[5]?'<span class="badge">Mais escolhido</span>':''}<h3>${x[0]}</h3><div class="pr">${x[1]}<small>${x[2]}</small></div><p>${x[3]}</p><ul>${J(x[4],y=>`<li>${y}</li>`)}</ul><a class="btn" ${cta(m,x[0])}>${x[5]?'Quero este':'Escolher'}</a></article>`)}</div></section>
-<section class="w sec sp" id="${i}-gar"><div class="gar rv"><span>🛡️</span><div><h2>${m.gT}</h2><p>${m.gp}</p></div></div></section>
-<section class="fin"><div class="w rv"><h2>${m.fT}</h2><p>${m.fp}</p><div class="row c"><a class="btn" ${cta(m)}>${m.cta}</a><a class="btn ghost" href="https://wa.me/5511954464454?text=${encodeURIComponent('Olá, Gabriel! Quero saber mais sobre este conceito de site.')}" target="_blank" rel="noopener">Falar com o desenvolvedor</a><a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(m.ad.split(' · ')[0]+', São Caetano do Sul, SP')}">📍 Como chegar</a></div><p class="addr">📍 ${m.ad}</p><p class="seo">${m.seo}</p></div></section></main>`};
+const wa=t=>`https://wa.me/5511954464454?text=${encodeURIComponent("Olá, Gabriel! "+t)}`;
+const page=m=>`<main id="${m.id}" class="pg ${m.th}" hidden>${m.body(wa(m.msg))}</main>`;
+
 $('#app').innerHTML=J(M,page);
 $('#tabs').innerHTML=J(M,m=>`<button class="tab" data-id="${m.id}">${m.tab}</button>`);
-$('#own').href="https://wa.me/5511954464454?text="+encodeURIComponent("Olá Gabriel! Vi o portfólio de landing pages e quero uma para o meu negócio.");
-let cur=M[0];
-document.addEventListener('click',e=>{
-const tb=e.target.closest('.tab');if(tb){show(tb.dataset.id,1);return}
-const t=e.target.closest('[data-t]');if(t){e.preventDefault();document.getElementById(t.dataset.t).scrollIntoView({behavior:'smooth'});return}
-const a=e.target.closest('[data-m]');if(a){e.preventDefault();const m=M.find(x=>x.id==a.dataset.m);cur=m;$('#dlg').className=m.th;$('#dt').textContent='Solicitar orçamento · '+m.name;$('#fi').innerHTML=J(m.opts,o=>`<option${o==a.dataset.p?' selected':''}>${o}</option>`);$('#dlg').showModal()}});
-$('#dx').onclick=()=>$('#dlg').close();
-$('#fs').onclick=()=>{const n=$('#fn').value.trim(),t=$('#ft').value.trim();if(!n||!t){(n?$('#ft'):$('#fn')).focus();return}
-window.open(wa(`Sou ${n} (meu WhatsApp: ${t}). Tenho interesse no conceito ${cur.name}. Serviço: ${$('#fi').value}.`),'_blank');$('#dlg').close()};
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-const sp=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const pg=e.target.closest('.pg');pg.querySelectorAll('.sub a[data-t]').forEach(a=>a.classList.toggle('on',a.dataset.t==e.target.id))}}),{rootMargin:'-35% 0px -55% 0px'});
-document.querySelectorAll('.sp').forEach(el=>sp.observe(el));
-</script>
-<script>
-const HM=$('#home'),TH=$('#topH'),TD=$('#topD'),FT=$('#ft');
+$('#own').href="https://wa.me/5511954464454?text="+encodeURIComponent("Olá Gabriel! Quero uma landing page para o meu negócio.");
+
 const ini=m=>m.name.replace(/&/g,'').split(' ').filter(Boolean).slice(0,2).map(w=>w[0]).join('');
-$('#pj').innerHTML=J(M,m=>`<article class="pc rv"><div class="pv ${m.th}"><b>${ini(m)}</b><span>${m.e}</span></div><div class="pb"><small>${m.tab}</small><h3>${m.name}</h3><p>${m.h1.replace(/<[^>]+>/g,'')}</p><div class="tg"><i>${m.modal?'Modal de orçamento':'CTA direto'}</i><i>WhatsApp</i><i>SEO local</i></div><a class="btn sm" href="#${m.id}" data-open="${m.id}">Ver landing page →</a></div></article>`)+`<article class="pc rv"><div class="pv ref"><b>SF</b><span>☕</span></div><div class="pb"><small>Referência real · cafeteria</small><h3>O Segredo da Felicidade</h3><p>Landing page publicada de uma cafeteria de São Caetano do Sul, feita por Enzo Coppini.</p><div class="tg"><i>Cardápio</i><i>Unidades</i><i>WhatsApp</i></div><a class="btn sm" href="https://enzocoppini.github.io/segredo-landing-page/" target="_blank" rel="noopener">Abrir site ↗</a></div></article>`;
-document.querySelectorAll('#pj .rv').forEach(el=>io.observe(el));
+const dom=m=>m.name.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/&/g,'').replace(/\s+/g,'');
+
+$('#pj').innerHTML=J(M,m=>`<article class="pc rv"><div class="pv ${m.th}"><div class="pv-bar"><i></i><i></i><i></i><span>${dom(m)}.com.br</span></div><div class="pv-body"><b>${ini(m)}</b><span>${m.e}</span></div></div><div class="pb"><small>${m.tab}</small><h3>${m.name}</h3><p>${m.h1.replace(/<[^>]+>/g,'')}</p><div class="tg"><i>WhatsApp direto</i><i>SEO local</i><i>Mobile-first</i></div><a class="btn sm" href="#${m.id}" data-open="${m.id}">Ver landing page →</a></div></article>`)+`<article class="pc rv"><div class="pv ref"><div class="pv-bar"><i></i><i></i><i></i><span>osegredodafelicidade.com</span></div><div class="pv-body"><b>SF</b><span>☕</span></div></div><div class="pb"><small>Referência real · cafeteria</small><h3>O Segredo da Felicidade</h3><p>Landing page publicada de uma cafeteria de São Caetano do Sul, feita por Enzo Coppini.</p><div class="tg"><i>Cardápio</i><i>Unidades</i><i>WhatsApp</i></div><a class="btn sm" href="https://enzocoppini.github.io/segredo-landing-page/" target="_blank" rel="noopener">Abrir site ↗</a></div></article>`;
+
 const SK={"Desenvolvimento web":["HTML","CSS","JavaScript","React","Node.js","Next.js"],"Programação":["Python","Java","PHP","Bash"],"Dados e visualização":["Pandas","SQL","Streamlit","Plotly"],"Ferramentas":["Git","GitHub","APIs REST","Postman"],"Certificações":["AWS Cloud Foundations","Cisco CCNA: Introduction to Networks","Postman API Fundamentals","Microsoft AI-900","Inglês C1 (EF SET)"]};
 $('#sk').innerHTML=Object.keys(SK).map(k=>`<div class="ch"><h3>${k}</h3><div>${J(SK[k],s=>`<span>${s}</span>`)}</div></div>`).join('')+'<a class="lk" href="https://www.linkedin.com/in/gabrielherrerademarchi/details/certifications/" target="_blank" rel="noopener">Ver todas no LinkedIn →</a>';
-function show(id,top){const m=M.find(x=>x.id==id);if(m)cur=m;HM.hidden=!!m;TH.hidden=!!m;TD.hidden=!m;FT.hidden=!m;
-document.querySelectorAll('.pg').forEach(p=>p.hidden=!m||p.id!=m.id);
-document.querySelectorAll('.tab[data-id]').forEach(b=>b.classList.toggle('on',!!m&&b.dataset.id==m.id));
-$('#wa').href=m?wa(m.msg):"https://wa.me/5511954464454?text="+encodeURIComponent("Olá Gabriel! Vi seu portfólio e quero uma landing page.");
-history.replaceState(null,'',m?'#'+m.id:location.pathname+location.search);if(top)scrollTo({top:0,behavior:'smooth'})}
-document.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o){e.preventDefault();show(o.dataset.open,1);return}
-if(e.target.closest('[data-back]')){show(null,0);setTimeout(()=>$('#projetos').scrollIntoView({behavior:'smooth'}),40)}});
+
+const HM=$('#home'),TH=$('#topH'),TD=$('#topD'),FT=$('#ft');
+function show(id,top){
+  const m=M.find(x=>x.id==id);
+  HM.hidden=!!m;TH.hidden=!!m;TD.hidden=!m;FT.hidden=!m;
+  document.querySelectorAll('.pg').forEach(p=>p.hidden=!m||p.id!=m.id);
+  document.querySelectorAll('.tab[data-id]').forEach(b=>b.classList.toggle('on',!!m&&b.dataset.id==m.id));
+  $('#wa').href=m?"https://wa.me/5511954464454?text="+encodeURIComponent("Olá Gabriel! Vi o conceito "+m.name+" no seu portfólio."):"https://wa.me/5511954464454?text="+encodeURIComponent("Olá Gabriel! Vi seu portfólio e quero uma landing page.");
+  history.replaceState(null,'',m?'#'+m.id:location.pathname+location.search);
+  if(top)scrollTo({top:0,behavior:'smooth'});
+}
+
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-t]');if(t){e.preventDefault();const el=document.getElementById(t.dataset.t);if(el)el.scrollIntoView({behavior:'smooth'});return}
+  const o=e.target.closest('[data-open]');if(o){e.preventDefault();show(o.dataset.open,1);return}
+  const tb=e.target.closest('.tab[data-id]');if(tb){show(tb.dataset.id,1);return}
+  if(e.target.closest('[data-back]')){show(null,0);setTimeout(()=>$('#projetos').scrollIntoView({behavior:'smooth'}),40);return}
+});
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
 show(location.hash.slice(1));
 </script>
 </body>
